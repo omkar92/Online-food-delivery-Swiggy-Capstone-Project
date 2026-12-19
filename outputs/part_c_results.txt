@@ -1,0 +1,24 @@
+PART C - INVESTMENT DECISION RESULTS
+
+BASELINE TOP 3
+Biryani: 0.8050
+South Indian: 0.3730
+Mughlai: 0.2326
+
+DEMAND TOP 3
+Biryani: 1.1971
+North Indian: 0.5669
+South Indian: 0.5258
+
+QUALITY TOP 3
+Desserts: 0.7852
+Bakery: 0.5434
+Biryani: 0.4301
+
+HEADROOM TOP 3
+Biryani: 0.5832
+Mughlai: 0.3405
+Bakery: 0.2833
+
+STABLE CUISINES ACROSS ALL FOUR MODELS
+Biryani
