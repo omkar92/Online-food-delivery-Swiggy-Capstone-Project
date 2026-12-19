@@ -169,6 +169,7 @@ if __name__ == "__main__":
     os.makedirs("outputs", exist_ok=True)
 
     cleaned_df, results, nonstandard_chain_values = clean_data()
+    cleaned_df.to_csv("outputs/restaurants_clean.csv", index=False)
 
     with open("outputs/part_a_results.txt", "w", encoding="utf-8") as file:
         for key, value in results.items():
