@@ -1,4 +1,3 @@
-
 import sys
 sys.path.insert(0, ".")
 
@@ -8,28 +7,18 @@ import pandas as pd
 from helpers import load_csv, drop_exact_duplicates, count_distinct, fmt
 
 
-# -----------------------------------------
-# STEP 1: LOAD DATA AND REMOVE DUPLICATES
-# -----------------------------------------
-
 def clean_data():
-
+    # Step 1: Load the raw dataset and count rows before deduplication.
     df = load_csv("data/restaurants_raw.csv")
-
     raw_rows = len(df)
 
-    # Count duplicates before removing them
+    # Count exact duplicate rows, then remove them while keeping first occurrence.
     df = drop_exact_duplicates(df)
-
     rows_after_dedupe = len(df)
     duplicate_rows = raw_rows - rows_after_dedupe
 
-    # -----------------------------------------
-    # STEP 2: COUNT ORIGINAL DEFECTS
-    # -----------------------------------------
-
+    # Step 2: Count defects after deduplication and before any replacements.
     blank_rating = int(df["rating"].isna().sum())
-
     impossible_rating = int((df["rating"] > 5).sum())
     impossible_price = int((df["price_for_two"] > 3000).sum())
     negative_orders = int((df["monthly_orders"] < 0).sum())
@@ -37,10 +26,13 @@ def clean_data():
     distinct_city_spellings_before = count_distinct(df["city"])
     distinct_cuisine_spellings_before = count_distinct(df["cuisine"])
 
-    # -----------------------------------------
-    # STEP 3: STANDARDISE TEXT
-    # -----------------------------------------
+    # Required by A.3: count values that are not exactly "Yes" or "No".
+    # Keep this as a separate variable; it is not one of the 25 A.1 result keys.
+    nonstandard_chain_values = int(
+        (~df["is_chain"].isin(["Yes", "No"])).sum()
+    )
 
+    # Step 3: Standardise city, cuisine and chain values using map() functions.
     def standardise_city(value):
         value = value.strip().lower()
 
@@ -49,7 +41,7 @@ def clean_data():
             "new delhi": "Delhi",
             "bombay": "Mumbai",
             "calcutta": "Kolkata",
-            "madras": "Chennai"
+            "madras": "Chennai",
         }
 
         if value in synonyms:
@@ -67,11 +59,7 @@ def clean_data():
 
     def standardise_chain(value):
         value = value.strip().lower()
-
-        if value in ["yes", "y"]:
-            return 1
-
-        return 0
+        return 1 if value in ["yes", "y"] else 0
 
     df["city"] = df["city"].map(standardise_city)
     df["cuisine"] = df["cuisine"].map(standardise_cuisine)
@@ -80,51 +68,31 @@ def clean_data():
     distinct_city_after = count_distinct(df["city"])
     distinct_cuisine_after = count_distinct(df["cuisine"])
 
-    # -----------------------------------------
-    # STEP 4: REPLACE IMPOSSIBLE VALUES
-    # -----------------------------------------
-
-    # Calculate medians before replacing anything
+    # Step 4: Calculate all valid-value medians on the deduplicated,
+    # all-city table before replacing any impossible values.
     median_valid_rating = df.loc[
-        df["rating"].notna() & (df["rating"] <= 5),
-        "rating"
+        df["rating"].isna() | (df["rating"] <= 5), "rating"
     ].median()
 
     median_valid_price = df.loc[
-        df["price_for_two"] <= 3000,
-        "price_for_two"
+        df["price_for_two"] <= 3000, "price_for_two"
     ].median()
 
     median_valid_orders = df.loc[
-        df["monthly_orders"] >= 0,
-        "monthly_orders"
+        df["monthly_orders"] >= 0, "monthly_orders"
     ].median()
 
-    # Replace impossible values
+    # Replace impossible values with their corresponding valid-value medians.
     df.loc[df["rating"] > 5, "rating"] = median_valid_rating
+    df.loc[df["price_for_two"] > 3000, "price_for_two"] = median_valid_price
+    df.loc[df["monthly_orders"] < 0, "monthly_orders"] = median_valid_orders
 
-    df.loc[
-        df["price_for_two"] > 3000,
-        "price_for_two"
-    ] = median_valid_price
-
-    df.loc[
-        df["monthly_orders"] < 0,
-        "monthly_orders"
-    ] = median_valid_orders
-
-    # -----------------------------------------
-    # STEP 5: FILL BLANK RATINGS
-    # -----------------------------------------
-
+    # Step 5: Calculate the mean of non-blank ratings after Step 4,
+    # then fill blank ratings with that mean.
     mean_rating_observed = df["rating"].mean()
-
     df["rating"] = df["rating"].fillna(mean_rating_observed)
 
-    # -----------------------------------------
-    # STEP 6: FILTER TIER-1 CITIES
-    # -----------------------------------------
-
+    # Step 6: Keep only the eight Tier-1 cities.
     tier1_cities = [
         "Mumbai",
         "Delhi",
@@ -133,39 +101,28 @@ def clean_data():
         "Chennai",
         "Kolkata",
         "Pune",
-        "Ahmedabad"
+        "Ahmedabad",
     ]
 
-    tier1_rows = int(df["city"].isin(tier1_cities).sum())
+    tier1_mask = df["city"].isin(tier1_cities)
+    tier1_rows = int(tier1_mask.sum())
+    tier2_rows_excluded = int(len(df) - tier1_rows)
+    df = df[tier1_mask].copy()
 
-    tier2_rows_excluded = len(df) - tier1_rows
-
-    df = df[df["city"].isin(tier1_cities)].copy()
-
-    # -----------------------------------------
-    # STEP 7: CREATE PRICE TIERS
-    # -----------------------------------------
-
+    # Step 7: Create price tiers from the cleaned price_for_two values.
     def assign_price_tier(price):
-
         if price < 300:
             return "Budget"
-
         elif price < 600:
             return "Mid"
-
         elif price < 1000:
             return "Premium"
-
         else:
             return "Luxe"
 
     df["price_tier"] = df["price_for_two"].map(assign_price_tier)
 
-    # -----------------------------------------
-    # CALCULATE FINAL RESULTS
-    # -----------------------------------------
-
+    # Calculate the 25 required A.1 results.
     chain_restaurants = int(df["is_chain"].sum())
 
     tier_Budget = int((df["price_tier"] == "Budget").sum())
@@ -174,14 +131,8 @@ def clean_data():
     tier_Luxe = int((df["price_tier"] == "Luxe").sum())
 
     total_monthly_orders = int(df["monthly_orders"].sum())
-
     mean_monthly_orders = df["monthly_orders"].mean()
-
     mean_rating_clean = df["rating"].mean()
-
-    # -----------------------------------------
-    # RETURN CLEANED DATA AND RESULTS
-    # -----------------------------------------
 
     results = {
         "raw_rows": raw_rows,
@@ -208,30 +159,24 @@ def clean_data():
         "tier_Luxe": tier_Luxe,
         "total_monthly_orders": total_monthly_orders,
         "mean_monthly_orders": mean_monthly_orders,
-        "mean_rating_clean": mean_rating_clean
+        "mean_rating_clean": mean_rating_clean,
     }
 
-    return df, results
+    return df, results, nonstandard_chain_values
 
-
-# -----------------------------------------
-# WRITE RESULTS FILE
-# -----------------------------------------
 
 if __name__ == "__main__":
-
     os.makedirs("outputs", exist_ok=True)
 
-    cleaned_df, results = clean_data()
+    cleaned_df, results, nonstandard_chain_values = clean_data()
 
-    with open("outputs/part_a_results.txt", "w") as file:
-
+    with open("outputs/part_a_results.txt", "w", encoding="utf-8") as file:
         for key, value in results.items():
             file.write(f"{key} = {fmt(value)}\n")
 
-    print("Part A cleaning completed successfully!")
-    print("\nCleaned dataset shape:", cleaned_df.shape)
-
-    print("\nPart A Results:")
+    print("Part A cleaning completed.")
+    print("Cleaned Tier-1 dataset shape:", cleaned_df.shape)
+    print("Non-standard is_chain values for A.3:", nonstandard_chain_values)
+    print("\nPart A results:")
     for key, value in results.items():
         print(f"{key} = {fmt(value)}")
