@@ -1,0 +1,19 @@
+PART B - HYPOTHESIS TEST RESULTS
+
+TEST 1: PREMIUM VS MID
+Premium average: 325.3695
+Mid average: 433.1409
+T-statistic: -6.6342
+Degrees of freedom: 414.6393
+P-value: 0.0000000001
+Decision: Reject H0
+Interpretation: Premium restaurants have significantly lower average monthly orders.
+
+TEST 2: PIZZA VS MUGHLAI
+Pizza average: 332.1134
+Mughlai average: 332.2267
+T-statistic: -0.0053
+Degrees of freedom: 159.8311
+P-value: 0.4979022957
+Decision: Fail to reject H0
+Interpretation: Insufficient evidence that Pizza restaurants have lower average monthly orders.
