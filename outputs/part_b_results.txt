@@ -1,44 +1,24 @@
-PART B - BUSINESS DIAGNOSIS
-=============================================
-
-1. CUISINE PERFORMANCE
-------------------------------
-Top cuisine by total orders: North Indian
-Total monthly orders: 97609
-Top cuisine by average orders: Biryani
-Average monthly orders: 590.3534
-
-2. PRICE-TIER PERFORMANCE
-------------------------------
-Mid: 433.1409 average orders
-Budget: 361.4941 average orders
-Premium: 325.3695 average orders
-Luxe: 172.4222 average orders
-
-Best-performing price tier: Mid
-
-3. BEST CUISINE-PRICE COMBINATION
-------------------------------
-Best cell: Biryani | Mid
-Average monthly orders: 627.2469
-Eligible cells (10+ restaurants): 26
-
-4. HYPOTHESIS TEST 1: PREMIUM VS MID
-------------------------------
-Premium average: 325.3695
-Mid average: 433.1409
-T-statistic: -6.6342
-Degrees of freedom: 414.6393
-P-value: 0.0000000001
-Decision: Reject H0
-Interpretation: Premium restaurants have significantly lower average monthly orders.
-
-5. HYPOTHESIS TEST 2: PIZZA VS MUGHLAI
-------------------------------
-Pizza average: 332.1134
-Mughlai average: 332.2267
-T-statistic: -0.0053
-Degrees of freedom: 159.8311
-P-value: 0.4979022957
-Decision: Fail to reject H0
-Interpretation: Insufficient evidence that Pizza restaurants have lower average monthly orders.
+top_cuisine_by_total_orders = North Indian
+top_cuisine_total_orders = 97609
+top_cuisine_by_mean_orders = Biryani
+top_cuisine_mean_orders = 590.3534
+top_price_tier_by_mean_orders = Mid
+mean_orders_Budget = 361.4941
+mean_orders_Mid = 433.1409
+mean_orders_Premium = 325.3695
+mean_orders_Luxe = 172.4222
+cells_with_10_or_more = 26
+best_cell = Biryani | Mid
+best_cell_mean_orders = 627.2469
+test1_mean_a = 325.3695
+test1_mean_b = 433.1409
+test1_t = -6.6342
+test1_df = 414.6393
+test1_p_one_tail = 0.0000
+test1_reject_h0 = yes
+test2_mean_a = 332.1134
+test2_mean_b = 332.2267
+test2_t = -0.0053
+test2_df = 159.8311
+test2_p_one_tail = 0.4979
+test2_reject_h0 = no
