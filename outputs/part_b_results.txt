@@ -1,6 +1,30 @@
-PART B - HYPOTHESIS TEST RESULTS
+PART B - BUSINESS DIAGNOSIS
+=============================================
 
-TEST 1: PREMIUM VS MID
+1. CUISINE PERFORMANCE
+------------------------------
+Top cuisine by total orders: North Indian
+Total monthly orders: 97609
+Top cuisine by average orders: Biryani
+Average monthly orders: 590.3534
+
+2. PRICE-TIER PERFORMANCE
+------------------------------
+Mid: 433.1409 average orders
+Budget: 361.4941 average orders
+Premium: 325.3695 average orders
+Luxe: 172.4222 average orders
+
+Best-performing price tier: Mid
+
+3. BEST CUISINE-PRICE COMBINATION
+------------------------------
+Best cell: Biryani | Mid
+Average monthly orders: 627.2469
+Eligible cells (10+ restaurants): 26
+
+4. HYPOTHESIS TEST 1: PREMIUM VS MID
+------------------------------
 Premium average: 325.3695
 Mid average: 433.1409
 T-statistic: -6.6342
@@ -9,7 +33,8 @@ P-value: 0.0000000001
 Decision: Reject H0
 Interpretation: Premium restaurants have significantly lower average monthly orders.
 
-TEST 2: PIZZA VS MUGHLAI
+5. HYPOTHESIS TEST 2: PIZZA VS MUGHLAI
+------------------------------
 Pizza average: 332.1134
 Mughlai average: 332.2267
 T-statistic: -0.0053
