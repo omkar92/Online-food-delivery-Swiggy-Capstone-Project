@@ -1,79 +1,79 @@
-# Part B – Business Diagnosis Findings
+# Part B – Business Diagnosis
 
-## 1. Objective
+## 1. Cuisine Performance
 
-The objective of Part B is to understand how restaurant cuisines and price tiers perform based on monthly orders, and to test two business hypotheses using Welch's two-sample t-test.
+North Indian cuisine generates the highest total monthly orders at **97,609**, supported by its large restaurant presence of 192 outlets.
 
-## 2. Cuisine Performance
+Biryani has the highest average monthly orders per restaurant at **590.35**, despite having fewer restaurants (116).
 
-The cuisine analysis compares restaurant count, total monthly orders, average monthly orders per restaurant, average rating and average price for two.
+This highlights two different business opportunities:
+- North Indian contributes the largest overall order volume.
+- Biryani demonstrates stronger average demand per restaurant.
 
-Key findings:
+Therefore, total orders and average orders should both be considered when making catalog investment decisions.
 
-- North Indian generated the highest total monthly orders, with 97,609 orders across 192 restaurants.
-- Biryani recorded the highest average monthly orders per restaurant, at approximately 590.
-- Fast Food generated 72,194 total monthly orders across 155 restaurants.
+## 2. Price-Tier Performance
 
-## 3. Price-Tier Performance
+The Mid price tier records the highest average monthly orders at **433.14**, followed by Budget at 361.49, Premium at 325.37 and Luxe at 172.42.
 
-The price-tier analysis compares Budget, Mid, Premium and Luxe restaurants.
+The Biryani | Mid combination performs best among eligible cuisine-price combinations, with an average of **627.25 monthly orders** across restaurants.
 
-| Price Tier | Restaurants | Total Monthly Orders | Average Monthly Orders |
-|---|---:|---:|---:|
-| Budget | 427 | 154,358 | 361.49 |
-| Mid | 582 | 252,088 | 433.14 |
-| Premium | 203 | 66,050 | 325.37 |
-| Luxe | 45 | 7,759 | 172.42 |
+This suggests that the Mid tier is an important segment for catalog investment. However, the observed relationship does not establish that price alone causes higher order volumes.
 
-The Mid tier generated the highest total and average monthly orders.
-
-## 4. Hypothesis Testing
-
-### Test 1: Premium vs Mid
+## 3. Hypothesis Test 1 – Premium vs Mid
 
 **Null hypothesis (H0):** Premium restaurants have average monthly orders greater than or equal to Mid restaurants.
 
 **Alternative hypothesis (H1):** Premium restaurants have lower average monthly orders than Mid restaurants.
 
-Results:
+- Premium average: 325.37
+- Mid average: 433.14
+- Test statistic: -6.6342
+- Degrees of freedom: 414.6393
+- One-tailed p-value: approximately 0.0000
 
-- Premium average: 325.3695
-- Mid average: 433.1409
-- t-statistic: -6.6342
-- p-value: approximately 5.11e-11
+**Decision:** Reject H0 at the 5% significance level.
 
-**Decision:** Reject the null hypothesis at the 5% significance level.
+There is statistically significant evidence that Premium restaurants have lower average monthly orders than Mid restaurants.
 
-**Interpretation:** There is statistically significant evidence that Premium restaurants have lower average monthly orders than Mid restaurants.
+**Type I error in business terms:** We could incorrectly conclude that Premium restaurants receive fewer orders than Mid restaurants when, in reality, there is no such difference or Premium performs equally well or better. This could lead the business to underinvest in Premium restaurants.
 
-### Test 2: Pizza vs Mughlai
+## 4. Hypothesis Test 2 – Pizza vs Mughlai
 
 **Null hypothesis (H0):** Pizza restaurants have average monthly orders greater than or equal to Mughlai restaurants.
 
 **Alternative hypothesis (H1):** Pizza restaurants have lower average monthly orders than Mughlai restaurants.
 
-Results:
+- Pizza average: 332.11
+- Mughlai average: 332.23
+- Test statistic: -0.0053
+- Degrees of freedom: 159.8311
+- One-tailed p-value: 0.4979
 
-- Pizza average: 332.1134
-- Mughlai average: 332.2267
-- t-statistic: -0.0053
-- p-value: 0.4979
+**Decision:** Fail to reject H0 at the 5% significance level.
 
-**Decision:** Fail to reject the null hypothesis at the 5% significance level.
+There is insufficient statistical evidence to conclude that Pizza restaurants receive fewer average monthly orders than Mughlai restaurants.
 
-**Interpretation:** There is insufficient statistical evidence to conclude that Pizza restaurants have lower average monthly orders than Mughlai restaurants.
+Failing to reject H0 does not prove that the two cuisines perform equally. It only means the available data does not provide enough evidence for the proposed alternative hypothesis.
 
-## 5. Business Recommendations
+**Type II error in business terms:** We could fail to identify a real situation where Pizza restaurants receive fewer orders than Mughlai restaurants. This could cause the business to overlook a genuine performance gap.
 
-1. Investigate opportunities in the Mid price tier because it currently shows stronger order performance.
-2. Consider Biryani for further catalog investment because of its strong average orders per restaurant.
-3. Avoid making decisions based only on total orders; also consider restaurant count and average orders per restaurant.
-4. Use additional business measures such as revenue, profitability and customer retention before implementing catalog changes.
+## 5. Lurking Variable
 
-## 6. Conclusion
+A possible lurking variable is **restaurant location**.
 
-The analysis shows that North Indian leads in total monthly orders, while Biryani leads in average monthly orders per restaurant. The Mid price tier performs better than the Premium tier in average monthly orders.
+Restaurants in high-demand areas, business districts or densely populated neighbourhoods may receive more orders regardless of their price tier.
 
-The Pizza and Mughlai comparison does not provide sufficient statistical evidence of a difference in the tested direction.
+For example, Mid-tier restaurants may be concentrated in high-traffic locations, while Premium restaurants may be located in areas with lower order frequency.
 
-These findings provide the business diagnosis needed for the investment scoring and sensitivity analysis in Part C.
+Therefore, the observed relationship between price tier and monthly orders may partly reflect location differences rather than price itself.
+
+Further analysis should compare restaurants within similar locations before making pricing-related investment decisions.
+
+## 6. Business Recommendations
+
+1. Continue monitoring North Indian cuisine because it generates the highest overall order volume.
+2. Consider Biryani for catalog expansion because it has the highest average monthly orders.
+3. Prioritise investigation of the Mid price tier and the Biryani | Mid combination.
+4. Avoid making decisions about Pizza versus Mughlai based only on the current statistical test.
+5. Include location and other restaurant characteristics in future analysis to understand the drivers of order demand.
