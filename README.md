@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-This project focuses on analysing restaurant catalog data in the online food delivery industry using a synthetically generated Swiggy dataset.
+This project analyses restaurant catalog performance in the online food delivery industry using a synthetically generated Swiggy restaurant dataset.
 
-The objective is to identify which cuisines and price segments drive the highest monthly order volumes and recommend three cuisines that deserve greater catalog investment.
+The objective is to identify cuisines and price segments generating stronger monthly order volumes and recommend three cuisines for additional catalog investment.
 
 The project covers data cleaning, exploratory data analysis, statistical hypothesis testing, investment scoring, sensitivity analysis and AI-assisted business insights.
 
-### Business Questions
+## Business Questions
 
 - Can the restaurant listing data be trusted?
 - Which cuisines and price tiers generate the highest order volumes?
@@ -16,35 +16,35 @@ The project covers data cleaning, exploratory data analysis, statistical hypothe
 - Are Pizza restaurants receiving fewer orders than Mughlai restaurants?
 - Which three cuisines should receive additional catalog investment?
 
-## Tools & Technologies
+## Tools and Technologies
 
 - Python
 - Pandas
 - NumPy
 - SciPy
-- Git & GitHub
+- Git and GitHub
 
 ## Dataset Information
 
-The project uses a synthetically generated restaurant dataset containing information about:
+The project uses a synthetically generated restaurant dataset containing:
 
-- Restaurant ID and Name
+- Restaurant ID and name
 - City
 - Cuisine
-- Price for Two
-- Customer Rating
-- Rating Count
-- Monthly Orders
-- Chain Restaurant Status
+- Price for two
+- Customer rating
+- Rating count
+- Monthly orders
+- Chain restaurant status
 
-The raw dataset intentionally contains data-quality issues such as duplicate records, missing values, inconsistent spellings and impossible values.
+The raw dataset intentionally includes data-quality issues such as duplicate records, missing values, inconsistent spellings and impossible values.
 
-**Note:** This is synthetic data generated using the provided `generate_data.py` script. It does not represent actual Swiggy business records.
+**Important:** This is synthetic data generated using `generate_data.py`. It does not represent actual Swiggy business records.
 
 ## Project Structure
 
 ```text
-Swiggy-Restaurant-Catalog/
+Online-food-delivery-Swiggy-Capstone-Project/
 │
 ├── README.md
 ├── requirements.txt
@@ -83,12 +83,15 @@ Swiggy-Restaurant-Catalog/
     └── verification_log.md
 ```
 
+**Note:** The `data/` folder is generated locally when running the dataset generator. It is not included in the repository structure because generated raw data is not committed.
+
 ## How to Run the Project
 
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/omkar92/Online-food-delivery-Swiggy-Capstone-Project.git
+
 cd Online-food-delivery-Swiggy-Capstone-Project
 ```
 
@@ -104,7 +107,7 @@ pip install -r requirements.txt
 python generate_data.py
 ```
 
-This creates the raw dataset inside the `data/` folder.
+This creates the raw restaurant dataset inside the `data/` folder.
 
 ### 4. Run the analysis scripts
 
@@ -122,13 +125,13 @@ Part A generates the cleaned dataset required by Parts B and C.
 
 The following values are expected from the original generated dataset:
 
-```text
-restaurants_raw.csv rows = 1665
-sum of monthly_orders = 538485
-sum of price_for_two = 800700
-```
+| Metric | Expected value |
+|---|---:|
+| Raw restaurant rows | 1,665 |
+| Total monthly orders | 538,485 |
+| Total price for two | 800,700 |
 
-These values are used to verify the original dataset before performing data cleaning and analysis.
+These values help verify the original generated dataset before cleaning and analysis.
 
 ## Project Methodology
 
@@ -165,4 +168,36 @@ These values are used to verify the original dataset before performing data clea
 - Baseline and guided AI runs.
 - AI output verification.
 - Chart specifications.
-- Executive business memo
+- Executive business memo.
+
+## Key Findings
+
+- Biryani has the highest average monthly orders per restaurant, at approximately 590.
+- North Indian generates the highest total monthly orders, with 97,609.
+- The Mid price tier generates the highest total monthly orders, with 252,088.
+- The Premium versus Mid comparison shows statistically significant evidence of a difference in average monthly orders.
+- Biryani appears in the top three under all four investment scoring scenarios.
+
+## Investment Recommendation
+
+Biryani is the most consistent investment candidate across the four scoring scenarios.
+
+The baseline model recommends:
+
+1. Biryani
+2. South Indian
+3. Mughlai
+
+These recommendations are based on synthetic data and should be validated against actual business data before implementation.
+
+## Limitations
+
+- The dataset is synthetic and does not represent actual Swiggy transactions.
+- Monthly orders do not directly measure profitability.
+- Restaurant count is used as a proxy for competition.
+- Investment scores depend on selected metrics and model weights.
+- Statistical associations do not establish causation.
+
+## Conclusion
+
+This project demonstrates an end-to-end data analytics workflow, from raw data validation and statistical analysis to investment prioritisation and AI-assisted business recommendations.
