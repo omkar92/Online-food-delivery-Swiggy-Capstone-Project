@@ -1,0 +1,1258 @@
+restaurant_id,restaurant_name,city,cuisine,price_for_two,rating,rating_count,monthly_orders,is_chain,price_tier
+939,Royal Kitchen 939,Kolkata,Mughlai,230,3.9,307,125,1,Budget
+315,Desi Kitchen 315,Chennai,Biryani,430,4.091131700860357,1293,375,1,Mid
+253,Little Table 253,Delhi,Chinese,300,3.8,1214,451,1,Mid
+61,Royal Plate 61,Kolkata,Chinese,370,4.2,806,306,0,Mid
+196,Grand Darbar 196,Chennai,Mughlai,870,4.0,1182,210,0,Premium
+502,Desi Hub 502,Bengaluru,Street Food,300,3.8,680,294,0,Mid
+282,Royal Table 282,Mumbai,Bakery,460,4.5,1867,148,0,Mid
+56,Tasty Bites 56,Bengaluru,Desserts,180,4.6,1366,180,1,Budget
+744,Urban Hub 744,Hyderabad,Bakery,180,4.8,616,158,1,Budget
+1042,Little Kitchen 1042,Ahmedabad,Chinese,220,3.8,1192,329,1,Budget
+1475,Tasty Plate 1475,Delhi,North Indian,440,3.9,984,565,0,Mid
+386,Magic Kitchen 386,Chennai,Pizza,780,4.1,1416,202,0,Premium
+105,Grand Plate 105,Mumbai,Desserts,360,4.4,1303,206,0,Mid
+966,Magic House 966,Ahmedabad,South Indian,290,4.7,472,436,1,Budget
+1185,Tasty Plate 1185,Mumbai,Biryani,330,4.5,1872,578,0,Mid
+1443,Silver Bites 1443,Bengaluru,North Indian,540,3.6,1473,729,0,Mid
+1415,Urban House 1415,Kolkata,South Indian,260,4.0,1108,223,0,Budget
+835,Classic Corner 835,Bengaluru,Biryani,500,4.1,312,1307,0,Mid
+124,Spice Hub 124,Kolkata,Biryani,380,4.0,694,607,0,Mid
+724,Flavour Kitchen 724,Bengaluru,South Indian,400,4.1,2013,447,0,Mid
+702,Desi Table 702,Delhi,Street Food,220,4.0,838,471,1,Budget
+1060,Golden Plate 1060,Mumbai,Desserts,250,4.6,623,353,0,Budget
+441,Cafe House 441,Pune,Biryani,300,4.091131700860357,1739,571,0,Mid
+477,Urban Palace 477,Chennai,Fast Food,200,3.9,1699,473,0,Budget
+962,Spice Junction 962,Kolkata,Chinese,290,4.091131700860357,857,244,0,Budget
+843,Flavour Plate 843,Bengaluru,South Indian,260,4.2,1017,404,0,Budget
+259,Fresh Darbar 259,Delhi,Healthy Bowls,680,3.9,921,133,1,Premium
+796,Magic Junction 796,Kolkata,Fast Food,130,4.3,1011,206,0,Budget
+1071,Classic House 1071,Chennai,North Indian,230,4.1,820,312,0,Budget
+1341,Flavour Bites 1341,Delhi,Street Food,220,4.091131700860357,1237,429,0,Budget
+570,Desi Junction 570,Hyderabad,Biryani,410,4.3,739,371,0,Mid
+532,Spice Hub 532,Bengaluru,Desserts,90,4.8,881,130,0,Budget
+1162,Little Kitchen 1162,Bengaluru,Desserts,430,3.9,776,244,0,Mid
+1434,Golden Darbar 1434,Bengaluru,North Indian,550,4.2,1365,493,0,Mid
+562,Little Palace 562,Kolkata,Desserts,450,4.9,1266,176,0,Mid
+279,Magic Plate 279,Hyderabad,Desserts,110,4.5,789,132,0,Budget
+1229,Grand Table 1229,Kolkata,Street Food,110,4.4,586,275,0,Budget
+1131,Royal Table 1131,Delhi,North Indian,530,4.091131700860357,992,779,0,Mid
+64,Little Junction 64,Delhi,South Indian,250,4.1,582,619,0,Budget
+461,Magic House 461,Chennai,Continental,840,4.2,516,82,0,Premium
+975,Cafe Hub 975,Mumbai,Chinese,370,3.5,861,371,1,Mid
+743,Magic Junction 743,Mumbai,Pizza,640,3.4,1343,413,0,Premium
+763,Happy Hub 763,Hyderabad,Desserts,440,4.1,1109,77,1,Mid
+912,Urban Table 912,Hyderabad,Biryani,410,4.091131700860357,1223,822,1,Mid
+777,Spice Plate 777,Pune,Desserts,210,4.5,1703,76,0,Budget
+1177,Fresh Kitchen 1177,Bengaluru,Pizza,390,4.1,1335,510,0,Mid
+798,Silver Corner 798,Delhi,Fast Food,320,3.3,1158,673,1,Mid
+968,Spice Palace 968,Kolkata,Mughlai,800,3.6,346,273,0,Premium
+575,Grand Palace 575,Bengaluru,Desserts,400,4.4,5,315,1,Mid
+587,Silver Darbar 587,Delhi,Chinese,330,4.091131700860357,534,523,0,Mid
+401,Little Palace 401,Ahmedabad,Healthy Bowls,850,4.5,697,103,0,Premium
+1430,Urban Hub 1430,Chennai,Bakery,110,4.4,1316,176,0,Budget
+608,Desi Darbar 608,Pune,Street Food,200,4.0,459,403,1,Budget
+54,Tasty Palace 54,Bengaluru,Fast Food,250,3.8,326,319,0,Budget
+167,Happy House 167,Ahmedabad,South Indian,170,4.1,1179,428,0,Budget
+1258,Happy Hub 1258,Chennai,Fast Food,330,4.0,1648,800,0,Mid
+118,Tasty Junction 118,Delhi,Fast Food,280,3.3,1400,509,0,Budget
+1057,Desi Kitchen 1057,Chennai,North Indian,900,4.4,473,365,0,Premium
+922,Golden House 922,Ahmedabad,Pizza,600,3.8,1101,149,1,Premium
+740,Grand Kitchen 740,Delhi,North Indian,550,3.8,419,394,0,Mid
+1130,Little House 1130,Chennai,Chinese,540,4.3,1052,225,0,Mid
+402,Golden Junction 402,Delhi,Chinese,750,4.1,940,274,0,Premium
+1421,Hungry Plate 1421,Pune,Biryani,460,3.5,780,296,1,Mid
+1442,Golden Darbar 1442,Kolkata,Chinese,620,4.4,85,229,0,Premium
+855,Little Kitchen 855,Mumbai,North Indian,500,3.7,761,645,0,Mid
+706,Magic Hub 706,Hyderabad,Pizza,720,3.4,399,539,0,Premium
+180,Grand Corner 180,Bengaluru,Fast Food,330,3.8,1306,497,0,Mid
+149,Silver Table 149,Hyderabad,North Indian,770,4.4,123,286,1,Premium
+1190,Hungry Junction 1190,Mumbai,North Indian,370,4.5,125,470,0,Mid
+657,Royal Darbar 657,Delhi,South Indian,320,4.4,1291,483,0,Mid
+996,Spice House 996,Mumbai,Fast Food,290,3.5,1301,784,0,Budget
+190,Urban Plate 190,Pune,Chinese,330,4.3,968,212,0,Mid
+1358,Magic Darbar 1358,Delhi,North Indian,380,3.9,1637,642,0,Mid
+1173,Royal House 1173,Kolkata,Pizza,640,4.1,1243,181,0,Premium
+1359,Royal Plate 1359,Kolkata,North Indian,460,4.2,471,319,0,Mid
+1171,Happy Table 1171,Mumbai,Chinese,390,4.4,1334,556,0,Mid
+16,Hungry Darbar 16,Ahmedabad,South Indian,370,4.2,571,178,0,Mid
+813,Happy Kitchen 813,Kolkata,Desserts,200,4.7,1051,179,0,Budget
+458,Fresh Palace 458,Mumbai,North Indian,690,3.7,777,972,0,Premium
+697,Cafe Corner 697,Hyderabad,Bakery,300,4.2,1396,168,0,Mid
+322,Silver Palace 322,Hyderabad,South Indian,180,4.4,388,239,1,Budget
+1079,Silver Palace 1079,Chennai,North Indian,230,4.0,1249,264,0,Budget
+333,Golden Darbar 333,Chennai,South Indian,220,4.2,452,352,0,Budget
+944,Happy Bites 944,Pune,Chinese,440,4.091131700860357,759,185,1,Mid
+800,Royal Corner 800,Kolkata,Bakery,170,4.6,96,149,0,Budget
+792,Tasty Bites 792,Bengaluru,Chinese,510,4.3,476,239,0,Mid
+47,Classic Plate 47,Delhi,Chinese,530,4.4,840,734,0,Mid
+1086,Happy Hub 1086,Hyderabad,North Indian,690,4.2,1345,313,0,Premium
+601,Grand Kitchen 601,Chennai,Fast Food,490,3.9,1579,258,0,Mid
+1035,Silver Plate 1035,Mumbai,Street Food,210,4.3,121,513,0,Budget
+154,Tasty Plate 154,Bengaluru,North Indian,610,3.9,738,581,0,Premium
+566,Grand Table 566,Kolkata,Healthy Bowls,570,5.0,570,117,0,Mid
+90,Fresh Kitchen 90,Chennai,Continental,470,3.9,1131,94,0,Mid
+1478,Spice Table 1478,Mumbai,Fast Food,320,3.4,1057,377,0,Mid
+525,Golden Corner 525,Bengaluru,Desserts,330,4.8,328,748,1,Mid
+710,Classic Junction 710,Bengaluru,Fast Food,440,3.7,395,385,0,Mid
+21,Happy House 21,Chennai,North Indian,410,4.0,1067,202,1,Mid
+793,Tasty Corner 793,Pune,Fast Food,380,3.3,248,343,0,Mid
+1064,Silver Table 1064,Ahmedabad,Street Food,220,3.9,1020,207,0,Budget
+1392,Little Table 1392,Mumbai,Fast Food,170,3.3,2301,315,0,Budget
+506,Happy Corner 506,Bengaluru,Desserts,400,4.7,662,271,0,Mid
+187,Happy House 187,Chennai,Mughlai,620,4.6,470,219,0,Premium
+1052,Cafe Palace 1052,Mumbai,South Indian,200,4.2,1399,640,0,Budget
+19,Hungry Table 19,Chennai,South Indian,420,3.9,876,247,0,Mid
+1450,Flavour Bites 1450,Bengaluru,Healthy Bowls,870,4.091131700860357,850,138,0,Premium
+107,Flavour Bites 107,Bengaluru,Fast Food,390,3.7,1590,840,0,Mid
+1070,Urban Kitchen 1070,Bengaluru,Continental,810,3.3,780,52,0,Premium
+656,Spice Hub 656,Hyderabad,Continental,430,4.1,1103,180,0,Mid
+244,Golden Junction 244,Pune,Fast Food,280,3.9,944,413,0,Budget
+1238,Happy Kitchen 1238,Hyderabad,North Indian,420,3.8,1256,278,0,Mid
+1068,Desi Table 1068,Bengaluru,Pizza,730,3.4,1285,422,0,Premium
+531,Silver Junction 531,Mumbai,North Indian,380,4.2,1255,507,0,Mid
+257,Golden Table 257,Bengaluru,South Indian,220,4.3,1161,464,0,Budget
+1482,Urban Palace 1482,Bengaluru,Biryani,550,3.9,666,778,0,Mid
+472,Fresh Junction 472,Chennai,Healthy Bowls,320,4.3,757,99,0,Mid
+1342,Happy Palace 1342,Bengaluru,Street Food,190,4.3,1079,287,0,Budget
+544,Happy Palace 544,Kolkata,Pizza,370,4.2,705,267,0,Mid
+1239,Spice Table 1239,Pune,Biryani,340,4.1,1291,446,0,Mid
+715,Royal Palace 715,Mumbai,South Indian,320,4.0,823,579,0,Mid
+1082,Hungry Darbar 1082,Kolkata,Chinese,360,4.2,1067,296,0,Mid
+44,Little Kitchen 44,Mumbai,Biryani,620,4.3,871,448,0,Premium
+753,Little House 753,Kolkata,North Indian,740,4.6,738,429,0,Premium
+130,Tasty Table 130,Delhi,North Indian,470,3.9,684,714,0,Mid
+467,Silver Kitchen 467,Delhi,Chinese,200,3.9,703,392,0,Budget
+526,Flavour Bites 526,Delhi,Mughlai,700,4.1,708,415,0,Premium
+1015,Fresh Hub 1015,Mumbai,Bakery,230,3.8,391,396,0,Budget
+884,Royal Darbar 884,Chennai,Desserts,350,4.3,437,194,1,Mid
+1374,Desi Junction 1374,Delhi,Street Food,120,4.4,359,417,0,Budget
+1069,Golden Hub 1069,Chennai,Desserts,250,4.4,258,107,0,Budget
+165,Little House 165,Chennai,Chinese,320,4.2,1008,300,0,Mid
+1031,Classic Hub 1031,Mumbai,Continental,820,4.0,835,187,0,Premium
+885,Flavour Kitchen 885,Delhi,North Indian,250,4.3,905,655,1,Budget
+971,Silver Table 971,Pune,North Indian,150,4.2,887,418,0,Budget
+213,Fresh Hub 213,Kolkata,South Indian,260,4.3,602,439,0,Budget
+11,Desi House 11,Kolkata,Biryani,380,3.9,1513,542,0,Mid
+1371,Royal House 1371,Delhi,Chinese,260,4.0,232,364,0,Budget
+938,Tasty Bites 938,Bengaluru,South Indian,270,4.5,1215,552,0,Budget
+1326,Grand Corner 1326,Kolkata,Biryani,400,4.0,938,510,1,Mid
+398,Flavour Kitchen 398,Delhi,Biryani,180,4.2,318,517,0,Budget
+160,Little Corner 160,Mumbai,South Indian,230,4.0,1482,515,0,Budget
+623,Desi Plate 623,Delhi,Biryani,230,3.9,1615,527,0,Budget
+911,Spice House 911,Bengaluru,North Indian,290,3.9,1162,311,0,Budget
+466,Flavour Plate 466,Hyderabad,Continental,1230,4.2,356,177,0,Luxe
+1418,Royal Hub 1418,Kolkata,North Indian,570,4.3,5,451,1,Mid
+1437,Hungry Plate 1437,Bengaluru,South Indian,270,4.1,1189,440,0,Budget
+713,Little Hub 713,Bengaluru,Bakery,270,4.4,241,282,0,Budget
+128,Hungry Darbar 128,Hyderabad,Pizza,700,3.5,846,505,0,Premium
+1087,Little Bites 1087,Delhi,South Indian,350,4.6,1341,647,1,Mid
+1473,Tasty Corner 1473,Chennai,North Indian,440,4.3,196,474,0,Mid
+1084,Urban Bites 1084,Pune,Fast Food,340,4.5,1397,335,1,Mid
+716,Spice Table 716,Pune,South Indian,170,4.4,1148,286,0,Budget
+1260,Royal Corner 1260,Ahmedabad,Bakery,190,4.0,798,120,0,Budget
+1116,Tasty Kitchen 1116,Mumbai,Mughlai,420,4.091131700860357,969,370,1,Mid
+475,Little Plate 475,Delhi,Fast Food,250,4.1,650,560,0,Budget
+464,Spice Corner 464,Delhi,Desserts,260,4.5,507,204,0,Budget
+291,Happy Table 291,Bengaluru,Fast Food,180,3.9,158,772,0,Budget
+756,Royal Plate 756,Mumbai,Fast Food,250,3.9,1122,243,0,Budget
+1198,Little Bites 1198,Mumbai,Chinese,650,4.1,1157,490,0,Premium
+217,Fresh House 217,Ahmedabad,Chinese,490,3.3,1305,333,1,Mid
+479,Urban Table 479,Mumbai,Bakery,120,4.7,5,185,0,Budget
+1023,Magic Kitchen 1023,Hyderabad,Chinese,510,4.4,5,311,0,Mid
+927,Happy Junction 927,Delhi,South Indian,250,4.1,1098,629,0,Budget
+336,Magic House 336,Ahmedabad,Chinese,190,4.4,362,157,0,Budget
+932,Silver House 932,Delhi,Pizza,810,4.0,1048,492,0,Premium
+695,Flavour Bites 695,Mumbai,Biryani,390,4.1,1204,936,0,Mid
+1092,Silver Table 1092,Kolkata,Healthy Bowls,960,4.6,172,181,0,Premium
+732,Magic House 732,Ahmedabad,Pizza,570,3.5,825,413,0,Mid
+1298,Spice Junction 1298,Hyderabad,North Indian,800,4.1,546,361,0,Premium
+742,Tasty Bites 742,Hyderabad,Biryani,530,3.9,914,557,0,Mid
+397,Desi Table 397,Delhi,Desserts,600,4.3,1502,182,0,Premium
+646,Flavour Table 646,Pune,North Indian,780,4.1,1095,331,0,Premium
+660,Cafe Corner 660,Ahmedabad,Biryani,570,4.1,584,269,0,Mid
+319,Flavour Table 319,Bengaluru,South Indian,140,4.1,1540,725,0,Budget
+1327,Silver Darbar 1327,Chennai,South Indian,400,4.3,508,448,0,Mid
+990,Urban Hub 990,Mumbai,North Indian,790,4.3,1495,310,0,Premium
+1290,Classic Table 1290,Bengaluru,Chinese,540,3.5,699,192,1,Mid
+593,Silver Bites 593,Mumbai,Street Food,200,4.7,796,707,0,Budget
+280,Tasty Palace 280,Chennai,Desserts,330,4.091131700860357,1141,160,0,Mid
+687,Grand House 687,Bengaluru,Fast Food,210,4.0,1323,443,0,Budget
+942,Classic Darbar 942,Mumbai,North Indian,800,4.0,433,835,1,Premium
+307,Spice Hub 307,Bengaluru,Continental,770,4.0,221,94,0,Premium
+554,Royal House 554,Delhi,North Indian,210,4.3,383,550,1,Budget
+1251,Golden Hub 1251,Hyderabad,Fast Food,90,4.0,409,280,0,Budget
+246,Desi Palace 246,Pune,South Indian,230,3.6,849,342,0,Budget
+204,Hungry Palace 204,Mumbai,North Indian,450,3.7,653,645,0,Mid
+1332,Tasty Kitchen 1332,Bengaluru,South Indian,220,4.5,526,530,0,Budget
+959,Magic Corner 959,Kolkata,Bakery,170,3.8,7,136,0,Budget
+960,Tasty Plate 960,Hyderabad,South Indian,170,4.7,1922,257,0,Budget
+624,Silver House 624,Hyderabad,Fast Food,190,3.3,738,381,0,Budget
+1061,Classic Plate 1061,Delhi,Continental,750,4.2,589,258,0,Premium
+137,Tasty House 137,Delhi,North Indian,480,4.3,1228,806,0,Mid
+1265,Urban Palace 1265,Mumbai,Chinese,490,3.0,476,478,0,Mid
+1266,Cafe Hub 1266,Mumbai,Bakery,340,4.5,623,210,0,Mid
+234,Silver Junction 234,Delhi,Biryani,410,4.3,617,766,0,Mid
+524,Cafe Corner 524,Delhi,Fast Food,100,3.8,682,481,0,Budget
+809,Classic House 809,Hyderabad,Bakery,260,4.0,1298,279,0,Budget
+330,Spice Hub 330,Bengaluru,Street Food,80,3.8,219,205,0,Budget
+1286,Magic Palace 1286,Pune,South Indian,420,3.9,1206,230,0,Mid
+655,Little Table 655,Bengaluru,Continental,1520,4.3,911,274,0,Luxe
+1349,Spice Hub 1349,Hyderabad,Fast Food,310,3.5,637,418,0,Mid
+495,Silver Junction 495,Hyderabad,South Indian,250,4.0,1743,353,1,Budget
+241,Classic Palace 241,Kolkata,North Indian,700,4.5,705,542,0,Premium
+76,Fresh Bites 76,Mumbai,Biryani,490,4.5,83,1076,0,Mid
+193,Spice Darbar 193,Mumbai,South Indian,230,4.4,1225,354,0,Budget
+955,Grand Corner 955,Hyderabad,Chinese,470,3.1,5,248,0,Mid
+754,Silver Kitchen 754,Mumbai,Continental,1700,3.8,1221,91,0,Luxe
+145,Desi Plate 145,Delhi,Fast Food,430,4.091131700860357,340,865,0,Mid
+1004,Royal Corner 1004,Kolkata,Healthy Bowls,640,4.4,885,142,0,Premium
+625,Flavour Junction 625,Mumbai,Fast Food,200,4.1,1152,887,0,Budget
+2,Silver Palace 2,Chennai,North Indian,590,3.6,1373,404,0,Mid
+111,Fresh Junction 111,Hyderabad,Healthy Bowls,940,4.091131700860357,500,111,0,Premium
+411,Flavour Corner 411,Chennai,Pizza,920,4.1,491,136,0,Premium
+207,Desi Junction 207,Bengaluru,Mughlai,1000,4.3,462,295,0,Luxe
+908,Happy Corner 908,Mumbai,Desserts,320,4.3,1146,424,0,Mid
+35,Golden House 35,Pune,Fast Food,410,4.6,675,306,0,Mid
+1250,Desi Plate 1250,Pune,Biryani,650,3.7,987,489,0,Premium
+412,Spice Hub 412,Chennai,Street Food,200,3.8,1083,353,0,Budget
+749,Royal Darbar 749,Delhi,North Indian,540,3.8,958,1021,0,Mid
+404,Spice Bites 404,Bengaluru,Continental,1060,4.3,295,150,0,Luxe
+370,Silver Kitchen 370,Pune,Pizza,480,4.091131700860357,816,237,1,Mid
+1452,Desi Kitchen 1452,Bengaluru,Chinese,580,3.8,1450,497,1,Mid
+80,Magic Plate 80,Pune,Chinese,500,4.1,1298,379,0,Mid
+327,Silver Hub 327,Chennai,Desserts,290,4.3,1169,196,1,Budget
+573,Spice Plate 573,Mumbai,Chinese,220,3.8,57,529,0,Budget
+1310,Classic Bites 1310,Kolkata,Street Food,280,3.5,297,216,0,Budget
+206,Silver Junction 206,Kolkata,South Indian,200,4.6,1924,284,0,Budget
+667,Urban Bites 667,Bengaluru,Fast Food,290,3.8,1112,494,0,Budget
+1479,Silver Bites 1479,Bengaluru,Mughlai,690,4.6,886,383,0,Premium
+839,Desi Darbar 839,Chennai,Mughlai,730,3.8,620,194,0,Premium
+1347,Classic House 1347,Chennai,Biryani,420,4.5,1205,423,0,Mid
+293,Happy Bites 293,Hyderabad,Pizza,630,3.9,1346,304,0,Premium
+916,Flavour Table 916,Hyderabad,Fast Food,190,3.7,664,332,0,Budget
+603,Classic House 603,Hyderabad,Fast Food,360,3.7,1179,306,1,Mid
+726,Fresh Palace 726,Bengaluru,Pizza,400,4.5,184,244,0,Mid
+1099,Classic Corner 1099,Kolkata,Pizza,580,3.5,1166,269,0,Mid
+1404,Spice Hub 1404,Mumbai,Continental,630,3.5,726,169,0,Premium
+1255,Royal Kitchen 1255,Kolkata,Bakery,300,4.091131700860357,753,209,0,Mid
+789,Flavour Corner 789,Mumbai,Desserts,240,5.0,419,378,0,Budget
+993,Happy House 993,Delhi,North Indian,390,4.2,638,475,0,Mid
+674,Cafe House 674,Pune,South Indian,80,3.9,781,213,0,Budget
+633,Hungry Table 633,Pune,Chinese,430,4.0,202,300,0,Mid
+1338,Royal Kitchen 1338,Delhi,Healthy Bowls,330,5.0,2324,117,0,Mid
+685,Royal Hub 685,Ahmedabad,Pizza,240,3.9,1083,278,1,Budget
+273,Flavour Palace 273,Chennai,Street Food,250,4.5,636,150,0,Budget
+1417,Happy Table 1417,Ahmedabad,North Indian,970,4.2,177,201,0,Premium
+103,Cafe Hub 103,Ahmedabad,North Indian,600,4.3,954,420,1,Premium
+1410,Desi House 1410,Mumbai,North Indian,470,3.9,589,650,0,Mid
+488,Grand Plate 488,Bengaluru,Desserts,610,4.8,499,232,0,Premium
+549,Magic Darbar 549,Kolkata,Fast Food,200,3.9,766,218,0,Budget
+414,Silver Junction 414,Mumbai,Biryani,300,4.4,1087,594,0,Mid
+596,Silver Darbar 596,Mumbai,Desserts,210,5.0,214,300,1,Budget
+310,Flavour Corner 310,Pune,Chinese,190,3.9,1290,334,0,Budget
+541,Hungry Table 541,Kolkata,Fast Food,370,2.9,1436,121,0,Mid
+527,Desi Darbar 527,Bengaluru,Bakery,80,4.6,1161,255,0,Budget
+65,Golden Hub 65,Hyderabad,North Indian,320,4.1,791,476,0,Mid
+848,Grand Junction 848,Hyderabad,North Indian,840,4.091131700860357,802,577,1,Premium
+1175,Silver Junction 1175,Kolkata,Bakery,260,4.7,1523,224,0,Budget
+383,Urban Bites 383,Hyderabad,North Indian,290,4.4,1320,300,0,Budget
+108,Cafe House 108,Mumbai,Biryani,310,4.0,1400,513,0,Mid
+306,Classic Plate 306,Bengaluru,Bakery,170,4.7,327,405,0,Budget
+1324,Classic Kitchen 1324,Hyderabad,South Indian,230,4.9,772,434,0,Budget
+1001,Hungry Plate 1001,Mumbai,Continental,970,4.1,930,181,0,Premium
+297,Happy Palace 297,Kolkata,North Indian,390,4.2,325,299,0,Mid
+580,Urban Kitchen 580,Hyderabad,North Indian,470,3.4,269,379,0,Mid
+1498,Desi Darbar 1498,Bengaluru,Street Food,170,3.6,1855,142,0,Budget
+415,Little Hub 415,Delhi,Biryani,360,4.1,921,721,0,Mid
+1354,Royal Bites 1354,Ahmedabad,Desserts,330,4.5,704,78,0,Mid
+269,Urban Palace 269,Delhi,North Indian,520,3.8,1910,783,0,Mid
+989,Little Kitchen 989,Bengaluru,South Indian,310,4.7,1651,528,1,Mid
+768,Golden Table 768,Ahmedabad,Street Food,280,3.3,1470,128,0,Budget
+946,Golden Corner 946,Bengaluru,Continental,510,3.9,1333,80,0,Mid
+78,Classic Bites 78,Bengaluru,Fast Food,210,4.091131700860357,375,887,0,Budget
+298,Golden Junction 298,Chennai,Healthy Bowls,350,4.1,203,67,0,Mid
+48,Spice Hub 48,Delhi,Pizza,500,4.2,673,435,0,Mid
+1074,Grand Kitchen 1074,Ahmedabad,Healthy Bowls,620,4.1,1534,120,0,Premium
+766,Tasty Palace 766,Hyderabad,Bakery,250,4.6,1643,300,0,Budget
+1075,Spice Hub 1075,Mumbai,Fast Food,400,3.5,456,486,0,Mid
+769,Urban Corner 769,Kolkata,Bakery,300,4.091131700860357,273,207,0,Mid
+691,Happy Hub 691,Bengaluru,Chinese,240,4.1,275,576,1,Budget
+1032,Grand Bites 1032,Delhi,Fast Food,330,3.7,734,689,0,Mid
+1063,Magic Hub 1063,Delhi,North Indian,480,3.7,590,596,0,Mid
+542,Grand Hub 542,Hyderabad,Chinese,560,3.8,1151,375,0,Mid
+1464,Magic Table 1464,Mumbai,Mughlai,640,4.3,749,563,1,Premium
+1218,Silver Kitchen 1218,Bengaluru,Fast Food,260,3.9,5,841,0,Budget
+300,Desi Bites 300,Chennai,Pizza,960,4.091131700860357,1912,215,1,Premium
+38,Tasty Hub 38,Mumbai,Pizza,330,3.6,759,328,1,Mid
+822,Flavour Corner 822,Bengaluru,Fast Food,440,3.1,1538,406,1,Mid
+786,Classic Kitchen 786,Bengaluru,Pizza,500,4.2,639,368,0,Mid
+937,Desi Kitchen 937,Chennai,Chinese,420,4.1,5,615,0,Mid
+356,Tasty Corner 356,Kolkata,North Indian,570,3.2,585,313,1,Mid
+1259,Urban Darbar 1259,Hyderabad,Mughlai,450,4.2,1239,333,1,Mid
+1117,Fresh Palace 1117,Pune,Mughlai,260,4.2,1216,207,1,Budget
+690,Royal Kitchen 690,Mumbai,Street Food,280,4.1,300,211,0,Budget
+735,Classic Darbar 735,Delhi,North Indian,420,3.8,5,627,0,Mid
+1196,Royal Junction 1196,Mumbai,Desserts,410,4.3,1353,337,0,Mid
+70,Hungry Hub 70,Bengaluru,Mughlai,430,4.1,1094,515,0,Mid
+679,Silver Hub 679,Mumbai,Street Food,290,4.3,703,239,0,Budget
+747,Silver Junction 747,Bengaluru,Fast Food,230,3.9,635,502,0,Budget
+860,Silver House 860,Hyderabad,South Indian,270,3.8,1116,379,0,Budget
+1244,Fresh Junction 1244,Mumbai,South Indian,290,4.091131700860357,796,637,0,Budget
+1453,Happy Palace 1453,Mumbai,North Indian,710,4.2,1296,515,0,Premium
+245,Flavour Hub 245,Ahmedabad,Fast Food,200,4.1,1041,248,0,Budget
+435,Magic House 435,Delhi,Chinese,360,3.7,795,519,0,Mid
+1010,Hungry Table 1010,Mumbai,South Indian,260,4.3,475,473,1,Budget
+1047,Royal Hub 1047,Mumbai,North Indian,590,4.0,661,978,0,Mid
+158,Little Darbar 158,Chennai,Street Food,190,4.1,148,165,0,Budget
+248,Hungry Junction 248,Ahmedabad,Fast Food,300,4.0,86,263,0,Mid
+837,Happy Darbar 837,Mumbai,Mughlai,370,4.0,5,523,0,Mid
+1110,Golden House 1110,Mumbai,Healthy Bowls,650,4.2,1001,217,0,Premium
+89,Urban Plate 89,Kolkata,Continental,810,4.0,5,101,0,Premium
+876,Silver Hub 876,Pune,Pizza,450,4.6,799,362,0,Mid
+81,Happy Hub 81,Chennai,Pizza,720,3.6,1553,170,1,Premium
+159,Tasty Kitchen 159,Mumbai,Biryani,400,3.4,5,597,1,Mid
+224,Grand Corner 224,Pune,Fast Food,220,3.4,1101,259,0,Budget
+138,Little Table 138,Mumbai,Biryani,430,3.8,1111,702,0,Mid
+700,Silver House 700,Mumbai,North Indian,420,3.3,303,549,0,Mid
+982,Desi Corner 982,Delhi,Healthy Bowls,1290,4.1,759,215,0,Luxe
+1227,Hungry House 1227,Delhi,Desserts,300,4.4,183,291,0,Mid
+728,Little Kitchen 728,Bengaluru,Continental,1080,4.5,511,130,0,Luxe
+318,Royal Table 318,Chennai,Pizza,220,3.8,571,288,0,Budget
+216,Hungry Junction 216,Mumbai,Continental,800,4.1,276,176,0,Premium
+1215,Grand Palace 1215,Mumbai,South Indian,340,3.9,316,646,1,Mid
+572,Happy House 572,Hyderabad,Fast Food,290,3.6,847,513,0,Budget
+1096,Desi Table 1096,Kolkata,Fast Food,280,3.6,1157,387,0,Budget
+892,Classic Kitchen 892,Mumbai,South Indian,300,4.1,5,642,1,Mid
+1472,Urban Corner 1472,Bengaluru,Desserts,310,3.9,1437,173,1,Mid
+177,Golden Plate 177,Mumbai,Mughlai,580,4.2,557,474,0,Mid
+125,Grand Plate 125,Bengaluru,North Indian,500,3.7,800,865,0,Mid
+953,Spice Darbar 953,Delhi,Fast Food,300,4.091131700860357,494,374,0,Mid
+342,Magic Junction 342,Chennai,Desserts,220,4.8,716,130,0,Budget
+513,Silver Corner 513,Kolkata,Fast Food,300,3.6,1315,324,0,Mid
+831,Golden Table 831,Chennai,South Indian,270,4.1,334,306,0,Budget
+242,Royal Plate 242,Chennai,South Indian,200,4.2,602,249,0,Budget
+582,Happy Kitchen 582,Chennai,North Indian,580,3.7,316,707,0,Mid
+1205,Classic Kitchen 1205,Bengaluru,South Indian,310,4.4,1604,504,1,Mid
+604,Little Palace 604,Chennai,North Indian,400,4.2,1951,552,0,Mid
+774,Grand Plate 774,Ahmedabad,Chinese,350,4.0,593,247,0,Mid
+752,Tasty House 752,Chennai,North Indian,340,4.1,931,409,1,Mid
+1335,Happy Corner 1335,Chennai,South Indian,390,4.1,1059,330,0,Mid
+917,Urban Kitchen 917,Mumbai,Fast Food,300,4.2,1585,657,0,Mid
+1155,Happy Palace 1155,Hyderabad,Street Food,200,3.7,537,281,0,Budget
+1184,Desi Darbar 1184,Hyderabad,Street Food,210,3.5,1104,244,0,Budget
+1458,Urban Kitchen 1458,Mumbai,North Indian,340,4.0,1604,598,0,Mid
+1044,Desi Darbar 1044,Bengaluru,Biryani,570,4.0,813,552,0,Mid
+686,Silver Table 686,Ahmedabad,South Indian,250,4.7,1311,283,0,Budget
+1021,Magic House 1021,Ahmedabad,South Indian,290,3.8,565,253,0,Budget
+563,Silver Kitchen 563,Chennai,Street Food,240,4.2,423,142,0,Budget
+102,Spice Palace 102,Bengaluru,South Indian,140,4.1,1328,536,1,Budget
+1297,Urban Table 1297,Chennai,North Indian,450,3.7,1281,568,0,Mid
+765,Fresh Hub 765,Mumbai,North Indian,630,4.0,1358,587,0,Premium
+1295,Classic Darbar 1295,Delhi,Desserts,340,5.0,200,457,0,Mid
+399,Grand Corner 399,Ahmedabad,South Indian,310,4.3,1591,214,0,Mid
+275,Classic Hub 275,Kolkata,North Indian,570,3.8,820,338,1,Mid
+1161,Flavour House 1161,Kolkata,Mughlai,180,4.1,1089,127,0,Budget
+910,Grand Bites 910,Mumbai,Pizza,440,3.9,1239,426,1,Mid
+977,Magic Hub 977,Pune,North Indian,660,3.5,385,473,0,Premium
+132,Golden Plate 132,Delhi,Chinese,270,3.6,839,211,1,Budget
+417,Grand Plate 417,Kolkata,Chinese,340,4.1,1342,461,0,Mid
+590,Little Corner 590,Mumbai,Fast Food,430,3.7,1844,451,0,Mid
+393,Grand Junction 393,Mumbai,South Indian,430,4.9,656,371,0,Mid
+481,Spice Darbar 481,Pune,South Indian,290,3.9,515,266,0,Budget
+589,Happy Bites 589,Hyderabad,North Indian,550,3.8,1847,455,0,Mid
+734,Magic Table 734,Kolkata,Pizza,590,4.2,1142,233,0,Mid
+427,Classic Kitchen 427,Mumbai,Mughlai,450,4.091131700860357,1169,401,0,Mid
+143,Grand Bites 143,Bengaluru,Street Food,110,2.9,778,245,1,Budget
+547,Silver Hub 547,Hyderabad,Bakery,200,4.8,100,352,0,Budget
+668,Fresh House 668,Bengaluru,South Indian,240,4.3,1316,905,0,Budget
+23,Little Junction 23,Chennai,North Indian,370,4.9,914,692,0,Mid
+1237,Royal Plate 1237,Hyderabad,Mughlai,440,3.9,1934,263,0,Mid
+1368,Little Darbar 1368,Ahmedabad,Pizza,760,4.4,814,172,1,Premium
+231,Tasty Palace 231,Chennai,South Indian,120,3.9,444,225,1,Budget
+1114,Spice Kitchen 1114,Mumbai,South Indian,360,4.5,1125,758,0,Mid
+1328,Fresh Corner 1328,Mumbai,Healthy Bowls,730,4.3,5,111,1,Premium
+670,Urban Junction 670,Delhi,Pizza,670,3.9,825,346,0,Premium
+605,Urban Corner 605,Delhi,Pizza,490,3.8,1312,317,0,Mid
+508,Grand Darbar 508,Bengaluru,South Indian,80,4.2,5,253,0,Budget
+741,Flavour Hub 741,Mumbai,North Indian,290,3.7,1308,647,0,Budget
+178,Classic Kitchen 178,Mumbai,Pizza,480,3.8,127,387,0,Mid
+1454,Grand Palace 1454,Ahmedabad,North Indian,170,4.2,1277,400,1,Budget
+602,Silver Junction 602,Pune,Desserts,400,4.6,1024,255,0,Mid
+1180,Silver Kitchen 1180,Mumbai,Bakery,310,5.0,566,214,0,Mid
+1386,Happy Darbar 1386,Hyderabad,South Indian,350,3.3,870,421,0,Mid
+1283,Tasty Hub 1283,Delhi,North Indian,900,4.4,987,358,0,Premium
+979,Tasty House 979,Delhi,Continental,1080,4.4,621,200,0,Luxe
+815,Urban Table 815,Hyderabad,Mughlai,440,4.2,1169,405,0,Mid
+1125,Golden Palace 1125,Delhi,Desserts,190,4.7,242,197,1,Budget
+478,Tasty Table 478,Hyderabad,North Indian,400,4.2,1225,353,0,Mid
+262,Magic Plate 262,Bengaluru,South Indian,290,3.8,2124,409,0,Budget
+119,Spice Table 119,Hyderabad,Fast Food,420,4.6,879,465,1,Mid
+1156,Urban Palace 1156,Bengaluru,Street Food,240,4.2,1499,395,0,Budget
+952,Little Corner 952,Pune,North Indian,500,3.4,1675,438,0,Mid
+349,Magic Kitchen 349,Delhi,Street Food,270,3.8,785,196,1,Budget
+263,Fresh Hub 263,Delhi,Biryani,520,3.8,577,1060,1,Mid
+211,Desi Hub 211,Kolkata,Biryani,510,4.1,554,479,0,Mid
+671,Spice Plate 671,Pune,Pizza,170,4.091131700860357,1398,238,0,Budget
+559,Golden Corner 559,Mumbai,Pizza,390,3.8,1719,247,0,Mid
+1046,Desi House 1046,Ahmedabad,Pizza,700,4.0,1464,335,0,Premium
+1296,Flavour Plate 1296,Bengaluru,Desserts,220,4.4,1072,114,0,Budget
+615,Urban Table 615,Delhi,Healthy Bowls,940,4.1,1096,181,0,Premium
+909,Happy Bites 909,Chennai,Biryani,310,4.0,1838,354,0,Mid
+1303,Hungry House 1303,Kolkata,North Indian,410,3.8,583,183,1,Mid
+1435,Little Table 1435,Delhi,Chinese,340,3.7,5,448,1,Mid
+1405,Desi Table 1405,Ahmedabad,Pizza,400,4.2,453,131,0,Mid
+39,Desi Plate 39,Mumbai,North Indian,130,4.7,1018,260,0,Budget
+1307,Royal Kitchen 1307,Bengaluru,Chinese,410,3.8,353,624,0,Mid
+984,Desi Plate 984,Chennai,Bakery,200,4.2,1241,207,0,Budget
+849,Golden Palace 849,Bengaluru,Fast Food,140,4.4,935,479,0,Budget
+339,Tasty Plate 339,Chennai,North Indian,600,4.3,1194,409,0,Premium
+936,Classic Bites 936,Mumbai,Street Food,260,4.0,1112,464,0,Budget
+288,Golden Bites 288,Mumbai,Fast Food,250,4.1,873,426,1,Budget
+1206,Urban Hub 1206,Chennai,Chinese,330,3.8,1426,412,0,Mid
+516,Grand Palace 516,Delhi,North Indian,410,3.7,656,468,1,Mid
+223,Golden House 223,Hyderabad,Chinese,530,3.4,1527,226,0,Mid
+1403,Magic Table 1403,Mumbai,Chinese,290,3.6,1402,327,0,Budget
+1278,Cafe Plate 1278,Hyderabad,Healthy Bowls,270,3.8,1540,96,0,Budget
+31,Flavour Hub 31,Kolkata,Pizza,680,4.3,1116,258,0,Premium
+861,Silver Plate 861,Hyderabad,South Indian,300,4.0,1477,307,0,Mid
+1492,Little Palace 1492,Bengaluru,Desserts,430,5.0,164,280,0,Mid
+1107,Desi Junction 1107,Bengaluru,North Indian,560,4.0,306,1055,0,Mid
+1319,Grand Plate 1319,Pune,Street Food,150,4.1,110,127,0,Budget
+1355,Grand Hub 1355,Chennai,North Indian,810,3.8,496,162,0,Premium
+210,Spice Darbar 210,Bengaluru,North Indian,300,4.2,989,563,0,Mid
+215,Spice Hub 215,Bengaluru,North Indian,600,4.0,1260,661,0,Premium
+13,Little Palace 13,Hyderabad,South Indian,160,4.3,1001,547,0,Budget
+643,Little Junction 643,Mumbai,Desserts,400,4.7,1062,282,0,Mid
+1146,Flavour Bites 1146,Mumbai,Pizza,470,4.0,873,632,0,Mid
+1496,Magic House 1496,Mumbai,Chinese,240,4.0,1030,424,0,Budget
+191,Silver Palace 191,Ahmedabad,North Indian,520,3.5,48,361,1,Mid
+1412,Classic Junction 1412,Delhi,Chinese,650,4.4,782,213,0,Premium
+829,Desi Darbar 829,Pune,Desserts,270,4.091131700860357,5,164,0,Budget
+957,Tasty Corner 957,Delhi,Chinese,590,3.4,421,253,0,Mid
+546,Fresh Darbar 546,Bengaluru,North Indian,450,4.3,1403,375,1,Mid
+1136,Cafe Palace 1136,Mumbai,Chinese,640,4.091131700860357,983,319,1,Premium
+99,Cafe Corner 99,Pune,Bakery,300,4.1,1275,168,0,Mid
+1282,Flavour Corner 1282,Chennai,South Indian,240,4.9,847,377,0,Budget
+1145,Happy Palace 1145,Mumbai,Bakery,190,4.4,851,362,0,Budget
+396,Spice House 396,Delhi,South Indian,120,4.6,1025,652,0,Budget
+1183,Spice Hub 1183,Hyderabad,North Indian,170,4.0,1182,260,0,Budget
+1489,Little Junction 1489,Chennai,Pizza,490,3.8,1223,212,0,Mid
+948,Silver Palace 948,Kolkata,Pizza,410,4.3,1869,278,0,Mid
+350,Little Corner 350,Pune,North Indian,470,3.7,315,353,0,Mid
+166,Desi Hub 166,Pune,Fast Food,500,3.7,399,173,0,Mid
+418,Desi House 418,Hyderabad,North Indian,540,3.8,1171,733,0,Mid
+1315,Flavour Plate 1315,Ahmedabad,Biryani,410,4.1,216,382,0,Mid
+954,Desi Junction 954,Delhi,North Indian,410,4.0,1273,483,0,Mid
+363,Golden Hub 363,Hyderabad,Desserts,370,5.0,215,262,1,Mid
+620,Royal Darbar 620,Mumbai,Fast Food,320,3.9,476,278,1,Mid
+1248,Happy House 1248,Chennai,South Indian,180,3.8,677,332,0,Budget
+868,Cafe Kitchen 868,Bengaluru,North Indian,450,3.7,564,414,0,Mid
+755,Royal Table 755,Bengaluru,Healthy Bowls,310,4.6,1206,115,0,Mid
+1385,Happy Kitchen 1385,Hyderabad,Continental,680,3.8,288,167,0,Premium
+783,Cafe Hub 783,Pune,Fast Food,220,3.7,174,438,0,Budget
+1170,Fresh Palace 1170,Bengaluru,Continental,1500,4.6,663,93,0,Luxe
+299,Flavour Palace 299,Chennai,Biryani,440,4.091131700860357,1052,669,0,Mid
+1230,Silver Hub 1230,Mumbai,South Indian,80,4.091131700860357,1417,301,0,Budget
+324,Little Corner 324,Kolkata,Bakery,250,4.0,1112,128,0,Budget
+442,Flavour Hub 442,Mumbai,Bakery,130,4.6,1279,208,0,Budget
+1400,Tasty Kitchen 1400,Mumbai,Chinese,650,3.2,5,280,1,Premium
+1357,Grand Kitchen 1357,Kolkata,Fast Food,260,2.8,513,213,1,Budget
+970,Hungry House 970,Pune,Bakery,310,4.2,749,108,0,Mid
+1465,Royal Table 1465,Delhi,Continental,1590,3.8,1474,123,1,Luxe
+642,Cafe Darbar 642,Mumbai,Desserts,460,4.6,1521,197,0,Mid
+6,Royal Kitchen 6,Bengaluru,Chinese,290,3.4,816,664,1,Budget
+392,Happy Palace 392,Hyderabad,Street Food,200,4.0,1278,261,0,Budget
+183,Magic House 183,Chennai,Street Food,100,4.2,620,261,0,Budget
+371,Golden Junction 371,Kolkata,South Indian,230,3.9,1218,204,0,Budget
+866,Happy Table 866,Mumbai,Desserts,220,4.6,265,229,0,Budget
+1228,Golden Corner 1228,Pune,North Indian,950,4.5,1047,202,0,Premium
+1152,Little Junction 1152,Hyderabad,Chinese,270,3.7,1060,413,0,Budget
+812,Desi House 812,Mumbai,Pizza,800,4.0,1226,400,1,Premium
+739,Classic Table 739,Chennai,Fast Food,270,4.3,1138,594,0,Budget
+148,Golden Junction 148,Bengaluru,Chinese,390,3.3,980,487,0,Mid
+326,Cafe Kitchen 326,Mumbai,Fast Food,400,4.1,791,661,0,Mid
+380,Spice Hub 380,Kolkata,Healthy Bowls,1120,3.8,689,77,0,Luxe
+117,Royal Palace 117,Ahmedabad,Biryani,160,4.0,1505,291,0,Budget
+682,Flavour Table 682,Ahmedabad,Fast Food,230,4.3,1589,468,0,Budget
+408,Royal Junction 408,Mumbai,North Indian,440,3.7,375,772,0,Mid
+599,Royal House 599,Kolkata,Continental,480,4.2,1706,133,1,Mid
+369,Hungry Kitchen 369,Delhi,Mughlai,640,4.4,1319,755,0,Premium
+228,Desi Plate 228,Chennai,North Indian,660,4.2,675,328,0,Premium
+1128,Tasty Corner 1128,Kolkata,Street Food,280,3.5,5,148,0,Budget
+771,Classic Plate 771,Hyderabad,South Indian,270,4.0,297,413,0,Budget
+1225,Desi Plate 1225,Bengaluru,Healthy Bowls,660,4.6,1145,230,0,Premium
+919,Little Kitchen 919,Bengaluru,Fast Food,300,4.1,703,721,0,Mid
+377,Urban House 377,Bengaluru,Fast Food,180,3.8,1504,381,0,Budget
+826,Fresh Plate 826,Delhi,Chinese,470,3.9,610,497,1,Mid
+1007,Hungry Plate 1007,Delhi,South Indian,320,3.8,478,707,0,Mid
+1276,Classic Table 1276,Ahmedabad,North Indian,410,3.7,629,298,1,Mid
+1411,Spice Table 1411,Mumbai,Chinese,330,5.0,445,751,1,Mid
+693,Hungry Palace 693,Hyderabad,Mughlai,1170,3.9,808,204,0,Luxe
+865,Magic Palace 865,Kolkata,Chinese,80,3.9,666,169,0,Budget
+877,Magic Hub 877,Bengaluru,Desserts,160,4.9,496,239,1,Budget
+87,Urban Kitchen 87,Mumbai,North Indian,350,4.2,895,725,0,Mid
+882,Fresh Darbar 882,Chennai,Continental,1080,3.9,819,178,0,Luxe
+1261,Spice Darbar 1261,Chennai,Street Food,80,3.7,683,279,0,Budget
+1197,Royal Darbar 1197,Bengaluru,Mughlai,410,4.5,1066,344,1,Mid
+173,Cafe Darbar 173,Bengaluru,North Indian,720,4.1,1156,484,0,Premium
+1067,Tasty Bites 1067,Bengaluru,Continental,1800,4.2,587,114,0,Luxe
+609,Hungry Corner 609,Bengaluru,Fast Food,80,3.9,419,349,1,Budget
+1382,Royal Hub 1382,Hyderabad,Fast Food,480,3.9,625,288,0,Mid
+1147,Golden Plate 1147,Mumbai,North Indian,550,4.7,748,1034,0,Mid
+361,Happy Darbar 361,Bengaluru,Fast Food,310,3.3,813,397,0,Mid
+1191,Spice Junction 1191,Bengaluru,Fast Food,170,3.5,1396,468,1,Budget
+997,Fresh House 997,Kolkata,South Indian,340,3.7,1374,339,0,Mid
+652,Desi House 652,Ahmedabad,Mughlai,650,4.4,1015,180,0,Premium
+1094,Royal Bites 1094,Mumbai,Bakery,220,4.4,477,427,1,Budget
+156,Magic Corner 156,Pune,Continental,650,4.0,1110,142,0,Premium
+947,Grand Table 947,Delhi,Continental,1260,3.8,1317,200,0,Luxe
+1025,Fresh Bites 1025,Mumbai,Desserts,300,4.4,662,214,0,Mid
+1013,Tasty House 1013,Ahmedabad,Bakery,300,4.1,934,139,0,Mid
+271,Classic Plate 271,Delhi,Bakery,200,4.2,914,287,0,Budget
+1274,Cafe Table 1274,Hyderabad,Chinese,430,4.091131700860357,483,482,0,Mid
+698,Grand Table 698,Hyderabad,South Indian,270,4.3,685,473,0,Budget
+964,Hungry Junction 964,Delhi,Bakery,340,5.0,1282,326,1,Mid
+104,Hungry Bites 104,Delhi,Desserts,290,4.3,1091,238,1,Budget
+1214,Hungry Darbar 1214,Chennai,Pizza,300,3.9,1316,194,0,Mid
+974,Flavour Corner 974,Delhi,Fast Food,250,3.0,1530,766,0,Budget
+494,Happy Hub 494,Hyderabad,Street Food,260,3.9,407,292,0,Budget
+313,Golden Kitchen 313,Hyderabad,Biryani,380,4.4,5,691,1,Mid
+1078,Cafe Corner 1078,Mumbai,Pizza,400,3.8,406,415,0,Mid
+1273,Little Corner 1273,Bengaluru,Biryani,220,4.7,1261,679,1,Budget
+1270,Spice Kitchen 1270,Bengaluru,Desserts,390,4.5,496,290,0,Mid
+36,Golden Palace 36,Kolkata,South Indian,240,4.1,675,482,0,Budget
+730,Grand Bites 730,Bengaluru,Biryani,280,4.1,793,428,0,Budget
+1312,Grand House 1312,Delhi,Pizza,510,3.9,1157,779,0,Mid
+1436,Fresh Table 1436,Mumbai,North Indian,560,4.1,675,798,0,Mid
+483,Grand Bites 483,Hyderabad,Continental,1510,3.7,444,105,0,Luxe
+1460,Flavour Plate 1460,Kolkata,Mughlai,390,5.0,949,372,0,Mid
+1157,Spice Bites 1157,Bengaluru,Desserts,160,4.091131700860357,362,170,0,Budget
+208,Fresh Darbar 208,Bengaluru,Chinese,370,4.3,733,472,0,Mid
+1389,Urban Darbar 1389,Delhi,Fast Food,250,3.5,912,567,0,Budget
+131,Tasty Table 131,Bengaluru,Chinese,390,4.0,1395,574,0,Mid
+1016,Silver Plate 1016,Bengaluru,Healthy Bowls,610,4.8,371,314,1,Premium
+649,Royal House 649,Pune,Biryani,400,4.1,1686,486,0,Mid
+827,Flavour Corner 827,Kolkata,Pizza,700,3.8,1404,236,0,Premium
+1388,Royal Hub 1388,Kolkata,Mughlai,710,4.4,857,242,0,Premium
+480,Desi Palace 480,Mumbai,Healthy Bowls,530,4.2,113,138,0,Mid
+1316,Happy Corner 1316,Kolkata,Biryani,240,4.3,1003,401,0,Budget
+168,Fresh Junction 168,Mumbai,Bakery,280,3.9,1054,278,0,Budget
+628,Happy Darbar 628,Ahmedabad,Chinese,240,4.5,899,244,0,Budget
+1440,Desi Junction 1440,Delhi,Chinese,450,4.1,1325,521,1,Mid
+114,Cafe Kitchen 114,Pune,North Indian,770,4.3,1398,428,0,Premium
+135,Spice Corner 135,Bengaluru,North Indian,330,3.8,1554,364,0,Mid
+1118,Grand Bites 1118,Kolkata,Fast Food,320,3.8,1074,420,0,Mid
+63,Desi Plate 63,Kolkata,Fast Food,300,4.2,947,374,0,Mid
+323,Desi Kitchen 323,Chennai,Desserts,350,4.1,607,291,1,Mid
+434,Tasty Palace 434,Bengaluru,Desserts,480,5.0,809,215,0,Mid
+1391,Spice Junction 1391,Ahmedabad,Chinese,80,4.5,754,95,0,Budget
+770,Flavour Hub 770,Pune,Biryani,490,4.091131700860357,5,278,1,Mid
+921,Happy Hub 921,Ahmedabad,North Indian,350,3.8,424,249,1,Mid
+514,Magic Kitchen 514,Delhi,Healthy Bowls,540,4.091131700860357,1079,256,0,Mid
+255,Urban Table 255,Kolkata,Desserts,470,4.6,787,153,1,Mid
+294,Hungry Hub 294,Delhi,Pizza,620,4.1,580,628,0,Premium
+194,Fresh Corner 194,Pune,Biryani,440,3.9,1519,534,1,Mid
+987,Flavour Hub 987,Mumbai,Desserts,420,4.0,1643,284,0,Mid
+264,Silver Hub 264,Bengaluru,Healthy Bowls,1220,4.3,999,102,1,Luxe
+491,Happy Table 491,Pune,Street Food,240,4.1,488,157,0,Budget
+928,Golden Table 928,Mumbai,Mughlai,290,4.0,1609,283,0,Budget
+254,Fresh Palace 254,Pune,North Indian,500,4.3,833,584,0,Mid
+351,Spice Bites 351,Kolkata,North Indian,690,4.091131700860357,132,332,0,Premium
+112,Magic Hub 112,Ahmedabad,North Indian,210,4.0,211,209,1,Budget
+557,Classic Bites 557,Hyderabad,Chinese,680,3.8,885,270,0,Premium
+536,Hungry Bites 536,Hyderabad,Desserts,270,4.5,141,361,0,Budget
+189,Tasty Table 189,Bengaluru,Chinese,580,3.3,43,314,0,Mid
+871,Golden Darbar 871,Mumbai,Healthy Bowls,830,4.6,291,223,0,Premium
+1339,Urban House 1339,Delhi,Street Food,150,4.6,503,588,0,Budget
+197,Flavour Plate 197,Bengaluru,Desserts,470,3.9,1752,257,0,Mid
+425,Flavour Table 425,Ahmedabad,Bakery,250,4.1,436,185,0,Budget
+1367,Happy House 1367,Chennai,North Indian,590,4.2,834,613,1,Mid
+1126,Happy Table 1126,Hyderabad,South Indian,300,3.8,927,390,0,Mid
+644,Hungry Bites 644,Chennai,Continental,1800,4.6,1008,91,0,Luxe
+3,Little Kitchen 3,Mumbai,Chinese,280,3.4,642,375,0,Budget
+304,Magic House 304,Kolkata,Mughlai,750,4.5,150,353,0,Premium
+74,Tasty Corner 74,Hyderabad,Fast Food,290,3.7,730,382,0,Budget
+1150,Fresh Corner 1150,Mumbai,North Indian,560,3.6,1088,499,0,Mid
+15,Grand Hub 15,Delhi,Street Food,80,3.9,541,241,1,Budget
+1011,Flavour Kitchen 1011,Bengaluru,Chinese,250,4.1,629,453,0,Budget
+1263,Silver Bites 1263,Ahmedabad,North Indian,480,4.1,1011,521,0,Mid
+314,Golden Palace 314,Hyderabad,Mughlai,470,4.5,546,219,0,Mid
+972,Flavour Darbar 972,Bengaluru,North Indian,560,3.7,809,415,0,Mid
+635,Silver House 635,Pune,Biryani,660,4.6,737,467,0,Premium
+551,Tasty Junction 551,Delhi,Pizza,810,4.1,1763,261,0,Premium
+795,Royal Bites 795,Pune,Desserts,370,4.5,984,140,0,Mid
+707,Desi Kitchen 707,Delhi,Biryani,380,4.4,1552,605,1,Mid
+717,Hungry Plate 717,Mumbai,South Indian,190,4.3,745,564,0,Budget
+725,Golden House 725,Mumbai,Biryani,230,3.8,1088,372,0,Budget
+1038,Little Palace 1038,Pune,Continental,590,3.6,1419,89,0,Mid
+1287,Hungry Junction 1287,Mumbai,Biryani,80,4.1,1620,556,0,Budget
+374,Spice Darbar 374,Delhi,North Indian,420,4.3,1907,801,1,Mid
+24,Royal Junction 24,Hyderabad,Pizza,810,3.9,440,346,1,Premium
+295,Golden Hub 295,Kolkata,Continental,1230,4.1,394,185,0,Luxe
+1275,Grand House 1275,Hyderabad,Mughlai,400,3.6,1297,220,0,Mid
+1344,Royal Plate 1344,Delhi,Healthy Bowls,940,4.1,986,169,0,Premium
+881,Happy Table 881,Delhi,North Indian,560,4.5,1019,643,0,Mid
+1300,Grand House 1300,Bengaluru,Healthy Bowls,570,4.091131700860357,726,110,0,Mid
+29,Royal House 29,Ahmedabad,Desserts,360,4.4,1128,81,1,Mid
+419,Urban House 419,Pune,Street Food,220,3.9,581,273,0,Budget
+82,Cafe Table 82,Mumbai,Desserts,100,4.6,2219,205,0,Budget
+303,Silver Table 303,Bengaluru,Fast Food,130,3.6,692,417,0,Budget
+663,Urban Darbar 663,Mumbai,Mughlai,540,3.9,1350,490,1,Mid
+1280,Golden Kitchen 1280,Mumbai,North Indian,760,4.091131700860357,1392,847,0,Premium
+88,Golden Corner 88,Hyderabad,Pizza,470,3.7,1080,394,0,Mid
+490,Fresh Darbar 490,Pune,Mughlai,680,3.9,1207,383,0,Premium
+460,Silver Corner 460,Mumbai,North Indian,520,4.7,576,1079,0,Mid
+522,Grand Palace 522,Delhi,Chinese,520,3.7,903,316,0,Mid
+788,Golden Palace 788,Delhi,Street Food,320,3.9,1095,376,0,Mid
+1320,Tasty Junction 1320,Ahmedabad,Biryani,530,4.7,666,431,0,Mid
+444,Desi Hub 444,Kolkata,North Indian,160,4.091131700860357,1243,249,0,Budget
+476,Cafe Hub 476,Hyderabad,Chinese,330,3.9,597,488,1,Mid
+462,Urban Table 462,Delhi,South Indian,320,4.5,1006,775,1,Mid
+233,Cafe Bites 233,Chennai,Mughlai,880,4.3,288,255,0,Premium
+737,Hungry Palace 737,Chennai,Pizza,480,3.9,835,270,0,Mid
+540,Happy Corner 540,Hyderabad,Chinese,140,3.6,333,328,0,Budget
+1292,Royal Kitchen 1292,Pune,North Indian,530,4.091131700860357,1247,422,1,Mid
+847,Flavour Plate 847,Chennai,North Indian,1080,4.4,482,109,1,Luxe
+357,Classic Hub 357,Bengaluru,Desserts,360,5.0,863,339,0,Mid
+931,Grand Plate 931,Mumbai,Chinese,400,3.6,1350,544,0,Mid
+905,Hungry Table 905,Bengaluru,North Indian,690,5.0,497,836,0,Premium
+838,Grand Bites 838,Hyderabad,Desserts,400,5.0,882,323,0,Mid
+503,Cafe Plate 503,Bengaluru,Pizza,290,3.8,969,406,0,Budget
+343,Happy Junction 343,Bengaluru,South Indian,370,3.9,531,373,0,Mid
+632,Desi Palace 632,Mumbai,Mughlai,420,4.7,721,301,0,Mid
+129,Urban House 129,Hyderabad,Chinese,290,3.5,1661,419,0,Budget
+485,Tasty Table 485,Bengaluru,Mughlai,370,4.091131700860357,1212,621,0,Mid
+4,Tasty House 4,Delhi,Continental,1350,4.9,1329,102,0,Luxe
+627,Happy Kitchen 627,Mumbai,Desserts,550,4.4,1283,151,1,Mid
+1224,Grand House 1224,Mumbai,Desserts,130,4.3,5,122,0,Budget
+1304,Happy Kitchen 1304,Bengaluru,South Indian,280,4.2,1354,403,0,Budget
+284,Golden Darbar 284,Chennai,Bakery,180,4.6,763,199,0,Budget
+1459,Tasty Junction 1459,Delhi,Bakery,270,4.6,954,282,1,Budget
+1098,Magic Bites 1098,Hyderabad,Fast Food,380,3.7,1275,234,0,Mid
+598,Grand Palace 598,Delhi,Chinese,440,4.7,919,368,1,Mid
+888,Little Palace 888,Pune,Pizza,440,4.1,187,282,0,Mid
+688,Little Darbar 688,Bengaluru,Healthy Bowls,480,3.9,1108,164,0,Mid
+424,Silver Junction 424,Delhi,Pizza,450,4.4,346,430,0,Mid
+1302,Tasty Hub 1302,Chennai,South Indian,440,4.1,232,292,0,Mid
+123,Spice Junction 123,Mumbai,Bakery,140,4.091131700860357,71,352,0,Budget
+381,Flavour Bites 381,Bengaluru,South Indian,180,4.091131700860357,5,487,1,Budget
+201,Magic Corner 201,Bengaluru,Fast Food,380,3.4,1591,508,0,Mid
+991,Magic Kitchen 991,Pune,North Indian,480,4.3,983,170,0,Mid
+565,Little Corner 565,Mumbai,Pizza,710,3.9,1011,555,0,Premium
+1463,Fresh Hub 1463,Pune,Chinese,540,3.8,1117,277,0,Mid
+802,Urban Darbar 802,Delhi,Fast Food,320,3.7,1767,765,0,Mid
+1143,Grand Table 1143,Delhi,Biryani,160,4.5,1379,854,0,Budget
+1361,Urban Darbar 1361,Pune,Chinese,490,3.3,777,241,0,Mid
+1428,Silver House 1428,Mumbai,Street Food,230,3.6,1574,363,1,Budget
+913,Magic Corner 913,Hyderabad,Bakery,350,4.091131700860357,762,146,0,Mid
+463,Flavour Bites 463,Hyderabad,Bakery,150,4.5,151,107,0,Budget
+1219,Tasty Hub 1219,Mumbai,Pizza,500,3.4,1282,391,1,Mid
+1481,Flavour Darbar 1481,Delhi,South Indian,140,4.1,904,601,1,Budget
+116,Happy Hub 116,Ahmedabad,Fast Food,230,4.3,97,309,1,Budget
+97,Royal House 97,Mumbai,Fast Food,350,3.5,5,713,0,Mid
+1416,Magic Darbar 1416,Bengaluru,Chinese,540,3.6,788,210,0,Mid
+1467,Silver Junction 1467,Bengaluru,South Indian,170,3.4,1600,448,0,Budget
+647,Spice Darbar 647,Mumbai,Biryani,700,4.0,780,579,0,Premium
+898,Tasty Bites 898,Bengaluru,Chinese,330,4.8,922,528,0,Mid
+473,Royal Plate 473,Bengaluru,Pizza,580,4.091131700860357,716,422,0,Mid
+891,Golden Junction 891,Ahmedabad,Mughlai,630,4.5,914,216,1,Premium
+1138,Tasty Palace 1138,Ahmedabad,Healthy Bowls,790,4.1,1781,114,1,Premium
+1455,Hungry Corner 1455,Bengaluru,Street Food,170,4.2,1776,296,0,Budget
+451,Tasty Hub 451,Hyderabad,Chinese,550,3.7,1535,369,0,Mid
+182,Happy Palace 182,Pune,Biryani,330,4.4,2028,801,0,Mid
+518,Little Junction 518,Delhi,Bakery,270,3.9,1065,325,1,Budget
+329,Urban Bites 329,Delhi,Fast Food,220,3.6,1616,438,0,Budget
+373,Royal Bites 373,Bengaluru,South Indian,290,3.8,1466,655,0,Budget
+746,Classic Darbar 746,Chennai,South Indian,220,4.7,1000,546,0,Budget
+93,Urban Junction 93,Pune,Pizza,910,4.6,740,192,0,Premium
+1053,Royal House 1053,Pune,North Indian,580,4.4,1260,526,0,Mid
+561,Happy Junction 561,Ahmedabad,Continental,1450,3.9,1188,98,0,Luxe
+1174,Silver Junction 1174,Hyderabad,Street Food,230,4.1,1785,251,0,Budget
+1189,Silver Hub 1189,Ahmedabad,Biryani,400,4.0,930,348,0,Mid
+1199,Fresh House 1199,Mumbai,Chinese,340,3.7,908,594,0,Mid
+1379,Little Bites 1379,Chennai,Fast Food,190,3.7,321,356,1,Budget
+199,Happy Junction 199,Bengaluru,South Indian,160,4.2,486,486,0,Budget
+59,Magic Darbar 59,Bengaluru,North Indian,510,4.1,1155,969,0,Mid
+1019,Classic Plate 1019,Pune,Fast Food,380,4.4,1626,261,1,Mid
+935,Fresh Junction 935,Mumbai,North Indian,480,4.6,5,497,0,Mid
+1028,Classic Junction 1028,Delhi,Chinese,300,4.0,856,799,0,Mid
+1027,Classic Table 1027,Mumbai,Pizza,690,4.1,982,516,0,Premium
+203,Desi Kitchen 203,Delhi,Mughlai,510,4.2,955,493,0,Mid
+579,Royal Table 579,Pune,Bakery,240,3.7,586,224,0,Budget
+91,Silver Junction 91,Hyderabad,Fast Food,400,4.0,635,470,0,Mid
+150,Grand Darbar 150,Bengaluru,Fast Food,340,3.8,511,595,0,Mid
+68,Spice Kitchen 68,Mumbai,Pizza,860,4.091131700860357,409,668,0,Premium
+136,Classic Kitchen 136,Bengaluru,Bakery,140,4.0,22,254,0,Budget
+1132,Little Corner 1132,Ahmedabad,Biryani,460,4.0,836,293,0,Mid
+840,Happy Kitchen 840,Delhi,Pizza,570,3.7,830,475,1,Mid
+368,Cafe Plate 368,Pune,Continental,1360,4.5,1221,111,0,Luxe
+1451,Desi Corner 1451,Kolkata,Desserts,250,4.1,1310,64,1,Budget
+846,Royal Bites 846,Bengaluru,Chinese,570,3.8,334,307,0,Mid
+1223,Desi Plate 1223,Delhi,Continental,1290,4.2,5,169,1,Luxe
+574,Little Junction 574,Delhi,Street Food,80,4.4,230,244,0,Budget
+1062,Happy Plate 1062,Mumbai,South Indian,250,4.091131700860357,1539,503,0,Budget
+1048,Tasty House 1048,Chennai,Biryani,510,4.3,1147,634,0,Mid
+745,Silver Palace 745,Bengaluru,North Indian,750,4.5,1415,706,0,Premium
+421,Classic Kitchen 421,Delhi,Biryani,430,4.1,1362,984,1,Mid
+456,Silver Table 456,Bengaluru,North Indian,700,3.9,1463,299,0,Premium
+787,Little Bites 787,Hyderabad,North Indian,480,4.1,1236,497,0,Mid
+1441,Happy Darbar 1441,Pune,Bakery,390,4.5,835,109,0,Mid
+784,Happy Hub 784,Bengaluru,Desserts,370,5.0,84,164,0,Mid
+1360,Hungry Corner 1360,Delhi,North Indian,670,4.3,1105,766,0,Premium
+1294,Grand Table 1294,Delhi,Chinese,210,4.1,800,467,0,Budget
+980,Cafe Hub 980,Chennai,Continental,940,3.9,148,147,1,Premium
+733,Hungry Hub 733,Kolkata,Biryani,590,4.7,482,626,0,Mid
+362,Classic Hub 362,Mumbai,Mughlai,590,3.6,421,629,0,Mid
+675,Little House 675,Chennai,Continental,590,4.1,629,203,0,Mid
+1373,Silver Junction 1373,Delhi,South Indian,150,4.4,437,398,1,Budget
+335,Grand Kitchen 335,Pune,Bakery,250,4.4,540,146,1,Budget
+1253,Fresh Hub 1253,Mumbai,Bakery,190,4.6,790,368,1,Budget
+1330,Desi Kitchen 1330,Chennai,Healthy Bowls,770,4.5,528,134,0,Premium
+914,Fresh Palace 914,Hyderabad,North Indian,880,4.1,1247,420,1,Premium
+1193,Flavour Kitchen 1193,Ahmedabad,Biryani,380,4.3,679,496,0,Mid
+403,Classic Plate 403,Bengaluru,Biryani,320,4.0,607,907,0,Mid
+961,Silver Kitchen 961,Delhi,Bakery,240,4.9,997,346,0,Budget
+446,Golden House 446,Delhi,Pizza,250,4.3,472,281,0,Budget
+42,Flavour Bites 42,Chennai,Chinese,580,3.6,802,213,0,Mid
+1284,Urban Table 1284,Mumbai,North Indian,590,4.0,172,872,1,Mid
+833,Little Corner 833,Mumbai,South Indian,250,4.091131700860357,593,488,1,Budget
+1318,Happy Table 1318,Bengaluru,South Indian,300,4.3,747,684,0,Mid
+366,Happy Darbar 366,Delhi,North Indian,510,3.6,682,862,0,Mid
+1289,Cafe Plate 1289,Chennai,North Indian,130,4.4,160,329,0,Budget
+1005,Grand Plate 1005,Bengaluru,Mughlai,740,3.6,1008,142,0,Premium
+858,Tasty Palace 858,Bengaluru,Pizza,330,3.7,1923,306,0,Mid
+750,Grand Junction 750,Mumbai,Continental,1090,4.2,1268,313,0,Luxe
+664,Flavour Kitchen 664,Delhi,Biryani,390,3.8,1320,765,0,Mid
+1148,Desi Corner 1148,Mumbai,Chinese,260,4.4,208,425,0,Budget
+1105,Tasty House 1105,Delhi,Chinese,420,4.2,620,292,0,Mid
+1181,Hungry Table 1181,Mumbai,Chinese,550,3.9,886,408,1,Mid
+176,Little Junction 176,Delhi,Pizza,250,3.7,38,305,1,Budget
+1356,Desi Palace 1356,Hyderabad,Mughlai,590,3.9,82,329,0,Mid
+1396,Spice Palace 1396,Delhi,Street Food,200,3.4,1073,354,0,Budget
+1429,Hungry Table 1429,Hyderabad,Pizza,420,4.0,1941,304,1,Mid
+1299,Golden Darbar 1299,Mumbai,Fast Food,110,4.4,1990,479,0,Budget
+470,Flavour Table 470,Hyderabad,Continental,390,4.4,142,85,0,Mid
+1256,Golden Darbar 1256,Chennai,Fast Food,250,3.6,784,394,0,Budget
+595,Magic Plate 595,Kolkata,Desserts,250,4.2,1205,169,0,Budget
+1233,Desi Bites 1233,Delhi,Biryani,320,4.2,823,585,0,Mid
+482,Cafe Corner 482,Hyderabad,Chinese,670,3.5,562,146,0,Premium
+1456,Desi Table 1456,Hyderabad,Chinese,460,3.6,498,347,0,Mid
+1323,Urban Hub 1323,Bengaluru,Chinese,360,4.3,449,525,0,Mid
+585,Tasty Table 585,Pune,North Indian,660,4.6,605,301,1,Premium
+1034,Hungry Palace 1034,Pune,Fast Food,340,4.2,880,359,0,Mid
+803,Golden Plate 803,Mumbai,Healthy Bowls,930,4.7,1282,312,0,Premium
+1488,Classic Hub 1488,Bengaluru,Bakery,180,4.2,1335,386,0,Budget
+316,Royal Darbar 316,Hyderabad,North Indian,430,3.5,1320,280,0,Mid
+650,Magic Plate 650,Bengaluru,Desserts,500,4.091131700860357,924,175,1,Mid
+1029,Fresh Hub 1029,Kolkata,Fast Food,310,3.7,184,500,0,Mid
+925,Urban Palace 925,Pune,Continental,1380,3.7,753,120,0,Luxe
+978,Desi Plate 978,Mumbai,Biryani,340,4.2,1031,650,0,Mid
+355,Magic Palace 355,Chennai,Healthy Bowls,240,4.6,598,80,0,Budget
+533,Royal Palace 533,Ahmedabad,Biryani,430,3.9,575,290,1,Mid
+659,Fresh Plate 659,Pune,Chinese,380,3.7,1382,367,0,Mid
+1134,Royal Corner 1134,Kolkata,Pizza,80,4.2,60,87,0,Budget
+214,Classic Bites 214,Delhi,Biryani,330,3.3,844,1184,0,Mid
+981,Urban Kitchen 981,Bengaluru,North Indian,700,3.9,391,840,0,Premium
+141,Magic Hub 141,Kolkata,Healthy Bowls,970,4.7,1226,172,0,Premium
+1398,Desi Bites 1398,Mumbai,Chinese,230,3.3,962,486,1,Budget
+731,Happy Palace 731,Mumbai,Mughlai,230,4.4,1242,251,1,Budget
+720,Flavour Corner 720,Bengaluru,North Indian,650,4.2,1156,502,0,Premium
+1334,Grand Palace 1334,Delhi,South Indian,340,4.091131700860357,569,523,0,Mid
+348,Tasty Bites 348,Hyderabad,Chinese,380,3.4,1425,342,1,Mid
+1201,Royal Junction 1201,Bengaluru,North Indian,490,4.5,706,802,0,Mid
+782,Royal Corner 782,Hyderabad,Street Food,330,3.9,1260,207,0,Mid
+665,Royal Table 665,Chennai,Fast Food,470,4.091131700860357,1536,252,1,Mid
+762,Cafe Corner 762,Hyderabad,North Indian,470,4.4,1017,496,0,Mid
+718,Magic Palace 718,Mumbai,Chinese,440,3.9,773,558,1,Mid
+1058,Classic Palace 1058,Mumbai,South Indian,290,4.5,1039,369,1,Budget
+505,Royal Palace 505,Bengaluru,Mughlai,520,4.7,1391,386,0,Mid
+28,Hungry Junction 28,Hyderabad,Desserts,540,4.7,1487,166,0,Mid
+1151,Silver Corner 1151,Pune,Healthy Bowls,640,3.6,1069,135,0,Premium
+251,Silver Table 251,Delhi,Biryani,470,4.5,1976,278,0,Mid
+969,Golden Junction 969,Bengaluru,North Indian,260,3.8,539,823,0,Budget
+1222,Tasty Kitchen 1222,Delhi,North Indian,360,4.2,562,619,0,Mid
+1350,Little Hub 1350,Delhi,Fast Food,210,3.9,369,639,1,Budget
+422,Hungry Bites 422,Bengaluru,Fast Food,300,4.1,1094,823,0,Mid
+1009,Classic Table 1009,Delhi,Pizza,570,4.0,783,548,0,Mid
+1022,Desi Hub 1022,Ahmedabad,Fast Food,370,3.5,1078,321,0,Mid
+658,Fresh Darbar 658,Bengaluru,Healthy Bowls,890,4.2,711,150,0,Premium
+113,Tasty Hub 113,Mumbai,South Indian,410,4.6,1182,620,1,Mid
+83,Golden House 83,Kolkata,Continental,860,4.091131700860357,937,103,0,Premium
+1269,Happy Plate 1269,Pune,Healthy Bowls,700,4.0,144,115,0,Premium
+899,Royal Darbar 899,Hyderabad,Fast Food,270,3.9,866,299,0,Budget
+126,Urban Bites 126,Mumbai,North Indian,280,3.9,330,305,0,Budget
+616,Spice Darbar 616,Pune,North Indian,350,4.3,1037,173,0,Mid
+86,Classic Darbar 86,Pune,Chinese,280,3.7,1169,265,0,Budget
+869,Happy Corner 869,Chennai,Continental,1010,3.4,119,104,0,Luxe
+631,Magic Darbar 631,Bengaluru,Biryani,510,4.7,1069,736,1,Mid
+817,Grand Table 817,Hyderabad,Desserts,460,4.3,1033,107,1,Mid
+727,Golden Plate 727,Mumbai,Biryani,340,4.2,1284,824,1,Mid
+498,Fresh Palace 498,Ahmedabad,Mughlai,700,4.3,1592,221,0,Premium
+445,Fresh Corner 445,Delhi,North Indian,690,4.2,566,914,0,Premium
+1348,Classic Plate 1348,Chennai,Healthy Bowls,720,4.091131700860357,1432,190,0,Premium
+312,Golden Corner 312,Bengaluru,Fast Food,380,4.7,750,691,0,Mid
+416,Golden Plate 416,Hyderabad,Mughlai,620,4.3,1095,401,0,Premium
+84,Happy House 84,Ahmedabad,North Indian,870,4.5,410,202,0,Premium
+321,Happy Plate 321,Delhi,Mughlai,670,4.7,1126,521,0,Premium
+689,Happy Bites 689,Delhi,Fast Food,280,4.0,645,617,0,Budget
+870,Silver Palace 870,Chennai,South Indian,190,4.2,1109,305,0,Budget
+998,Magic Junction 998,Chennai,Mughlai,1080,4.1,1164,252,0,Luxe
+360,Cafe Bites 360,Bengaluru,Fast Food,340,3.6,154,628,0,Mid
+758,Magic Hub 758,Bengaluru,Chinese,480,3.4,1182,478,0,Mid
+550,Flavour Bites 550,Hyderabad,Chinese,310,3.4,400,389,0,Mid
+127,Golden Junction 127,Delhi,Mughlai,620,4.3,489,442,1,Premium
+413,Grand Plate 413,Delhi,Continental,810,4.0,908,201,1,Premium
+1101,Flavour Plate 1101,Delhi,North Indian,220,4.1,1173,451,0,Budget
+1026,Magic Corner 1026,Delhi,Healthy Bowls,810,3.8,1088,245,0,Premium
+600,Flavour Darbar 600,Delhi,Fast Food,270,3.8,710,681,1,Budget
+901,Hungry Palace 901,Mumbai,Fast Food,370,3.7,1811,592,0,Mid
+828,Golden Corner 828,Bengaluru,Continental,1040,4.3,1286,188,0,Luxe
+1406,Cafe Table 1406,Chennai,Biryani,80,4.1,1405,284,0,Budget
+1343,Hungry Palace 1343,Delhi,Healthy Bowls,610,4.2,692,331,0,Premium
+1018,Royal Junction 1018,Mumbai,Fast Food,410,3.5,129,470,0,Mid
+607,Flavour House 607,Delhi,Street Food,280,3.9,828,187,1,Budget
+875,Classic Plate 875,Mumbai,Biryani,280,4.0,971,778,1,Budget
+654,Tasty Darbar 654,Delhi,Biryani,540,4.3,545,504,0,Mid
+681,Classic Kitchen 681,Kolkata,Continental,620,4.3,800,104,0,Premium
+1192,Cafe Plate 1192,Chennai,Chinese,330,3.7,780,374,0,Mid
+352,Silver Hub 352,Pune,Mughlai,920,4.3,5,148,0,Premium
+1182,Golden Table 1182,Bengaluru,Desserts,280,4.8,1473,218,0,Budget
+781,Silver Table 781,Delhi,Bakery,170,4.6,687,189,0,Budget
+43,Classic House 43,Pune,Biryani,470,4.0,574,570,0,Mid
+267,Fresh Hub 267,Chennai,Chinese,530,4.2,349,320,1,Mid
+586,Tasty Table 586,Pune,South Indian,80,4.2,1392,234,0,Budget
+801,Happy Plate 801,Bengaluru,Pizza,690,4.3,837,752,0,Premium
+902,Tasty Junction 902,Mumbai,Chinese,440,4.2,1168,663,1,Mid
+1438,Magic House 1438,Mumbai,Pizza,840,4.6,784,445,0,Premium
+226,Little Plate 226,Bengaluru,Biryani,460,4.5,5,780,0,Mid
+767,Desi Corner 767,Chennai,Chinese,230,4.0,1352,334,0,Budget
+1186,Urban Plate 1186,Hyderabad,Street Food,100,3.8,1166,270,0,Budget
+872,Royal Bites 872,Hyderabad,Desserts,230,4.3,46,138,0,Budget
+712,Urban Corner 712,Pune,Desserts,210,4.3,681,82,0,Budget
+612,Tasty Bites 612,Kolkata,Street Food,230,4.0,1615,346,0,Budget
+965,Magic Table 965,Delhi,Chinese,320,4.091131700860357,1449,658,0,Mid
+334,Desi Darbar 334,Hyderabad,North Indian,360,4.4,2009,396,0,Mid
+1059,Hungry House 1059,Kolkata,Pizza,540,3.9,770,215,1,Mid
+676,Grand Kitchen 676,Ahmedabad,Biryani,520,4.0,5,467,0,Mid
+1446,Desi Junction 1446,Delhi,Street Food,240,4.0,418,243,0,Budget
+510,Fresh Palace 510,Delhi,North Indian,680,3.8,1371,531,1,Premium
+1176,Urban Plate 1176,Pune,North Indian,430,3.9,1180,221,0,Mid
+850,Classic House 850,Pune,Biryani,310,3.8,1188,378,0,Mid
+760,Hungry Bites 760,Chennai,Fast Food,280,4.0,598,358,0,Budget
+337,Fresh House 337,Delhi,South Indian,250,4.2,884,603,0,Budget
+1139,Urban Darbar 1139,Chennai,Street Food,290,3.7,824,199,0,Budget
+841,Tasty Junction 841,Delhi,North Indian,330,4.0,570,536,0,Mid
+1337,Little Corner 1337,Hyderabad,Mughlai,200,4.1,1618,313,0,Budget
+308,Magic Corner 308,Mumbai,Bakery,120,4.1,720,316,0,Budget
+1387,Happy Bites 1387,Hyderabad,Chinese,390,4.1,1763,317,0,Mid
+669,Silver House 669,Ahmedabad,Biryani,250,4.0,757,468,0,Budget
+364,Cafe Darbar 364,Delhi,Fast Food,170,3.8,978,529,1,Budget
+1204,Urban Bites 1204,Kolkata,Healthy Bowls,350,4.5,1698,76,0,Mid
+886,Happy Table 886,Delhi,Mughlai,460,4.7,1246,525,0,Mid
+523,Magic Hub 523,Delhi,Desserts,400,5.0,1176,360,0,Mid
+807,Silver Plate 807,Bengaluru,Chinese,340,3.5,959,445,0,Mid
+367,Grand Kitchen 367,Mumbai,Desserts,400,4.8,420,324,0,Mid
+431,Cafe Kitchen 431,Hyderabad,North Indian,370,4.7,936,327,1,Mid
+144,Hungry Darbar 144,Delhi,Desserts,210,4.5,895,439,0,Budget
+684,Tasty Plate 684,Hyderabad,Chinese,450,4.0,701,494,0,Mid
+278,Hungry Darbar 278,Mumbai,Continental,620,4.5,231,164,0,Premium
+515,Tasty Junction 515,Pune,South Indian,230,4.2,103,199,0,Budget
+95,Hungry Kitchen 95,Mumbai,Biryani,500,3.7,2153,838,1,Mid
+1088,Silver Plate 1088,Hyderabad,North Indian,370,4.2,434,288,0,Mid
+1178,Flavour Plate 1178,Mumbai,Street Food,80,4.0,740,312,0,Budget
+641,Flavour Junction 641,Delhi,Continental,800,4.0,1301,124,0,Premium
+992,Desi Plate 992,Mumbai,Fast Food,270,4.1,383,665,0,Budget
+243,Tasty Darbar 243,Mumbai,Desserts,300,4.3,5,242,1,Mid
+1345,Little Kitchen 1345,Pune,Biryani,80,4.3,135,171,0,Budget
+353,Spice Bites 353,Hyderabad,Chinese,540,4.0,582,314,0,Mid
+268,Happy Palace 268,Mumbai,Street Food,230,4.0,1413,348,0,Budget
+227,Spice Darbar 227,Delhi,Fast Food,220,4.091131700860357,656,652,1,Budget
+1264,Fresh Palace 1264,Bengaluru,Healthy Bowls,510,4.2,1538,202,0,Mid
+711,Royal Junction 711,Chennai,Biryani,360,3.7,1596,440,0,Mid
+1247,Magic Kitchen 1247,Chennai,Chinese,610,4.3,1204,292,0,Premium
+1083,Grand Bites 1083,Bengaluru,Biryani,400,5.0,1057,1024,0,Mid
+637,Little House 637,Hyderabad,Street Food,280,3.5,1247,202,0,Budget
+1159,Golden House 1159,Hyderabad,Fast Food,440,4.0,805,285,0,Mid
+1249,Fresh Corner 1249,Pune,South Indian,320,4.6,247,501,0,Mid
+453,Spice Hub 453,Delhi,Chinese,300,3.4,864,342,0,Mid
+606,Golden Table 606,Mumbai,Fast Food,190,3.8,699,717,0,Budget
+188,Fresh Kitchen 188,Mumbai,Biryani,300,4.0,555,821,0,Mid
+863,Fresh House 863,Hyderabad,Desserts,350,4.2,1262,263,0,Mid
+548,Magic Palace 548,Kolkata,Fast Food,520,3.9,1452,269,0,Mid
+1231,Spice Palace 1231,Chennai,Desserts,500,4.9,1004,132,1,Mid
+1381,Spice Hub 1381,Hyderabad,Bakery,270,4.8,5,377,1,Budget
+260,Happy Bites 260,Kolkata,South Indian,260,4.1,704,405,0,Budget
+576,Hungry Table 576,Bengaluru,Biryani,310,3.7,1093,377,0,Mid
+468,Cafe Table 468,Ahmedabad,Biryani,310,3.8,1211,237,0,Mid
+432,Desi Hub 432,Ahmedabad,Pizza,710,3.8,1642,215,0,Premium
+1234,Cafe Hub 1234,Ahmedabad,Bakery,130,4.4,1172,73,0,Budget
+790,Hungry Junction 790,Mumbai,Street Food,290,4.0,813,286,0,Budget
+903,Hungry Darbar 903,Hyderabad,Street Food,200,4.0,648,287,0,Budget
+235,Cafe Darbar 235,Delhi,Pizza,590,3.6,2124,207,0,Mid
+212,Flavour Kitchen 212,Mumbai,Chinese,330,4.2,1334,559,0,Mid
+286,Flavour Hub 286,Ahmedabad,Fast Food,330,3.5,877,272,0,Mid
+230,Fresh Darbar 230,Bengaluru,North Indian,380,4.4,1316,576,0,Mid
+33,Spice Kitchen 33,Bengaluru,North Indian,620,4.3,779,444,0,Premium
+437,Magic Corner 437,Delhi,Bakery,320,4.2,1870,289,0,Mid
+195,Happy Bites 195,Pune,North Indian,280,4.1,775,257,0,Budget
+454,Fresh Kitchen 454,Kolkata,Chinese,340,4.2,1576,295,0,Mid
+394,Urban Darbar 394,Delhi,Chinese,590,4.5,1395,605,0,Mid
+106,Magic Corner 106,Kolkata,Pizza,400,4.0,5,294,1,Mid
+487,Classic Hub 487,Mumbai,Pizza,610,3.9,792,270,0,Premium
+1210,Happy Plate 1210,Delhi,Desserts,320,4.3,874,177,0,Mid
+455,Little House 455,Chennai,Street Food,170,3.3,576,143,0,Budget
+163,Hungry Plate 163,Bengaluru,Street Food,170,4.0,1388,452,0,Budget
+1321,Silver Corner 1321,Mumbai,South Indian,350,3.9,1283,477,0,Mid
+202,Hungry Hub 202,Mumbai,Chinese,320,3.6,1301,557,0,Mid
+692,Royal House 692,Delhi,South Indian,260,4.5,1696,671,0,Budget
+1257,Flavour Table 1257,Mumbai,North Indian,540,4.4,792,1144,0,Mid
+501,Cafe Darbar 501,Delhi,Fast Food,210,3.5,969,566,0,Budget
+729,Golden Table 729,Mumbai,North Indian,320,4.0,5,791,0,Mid
+999,Urban Kitchen 999,Delhi,South Indian,260,4.2,1110,710,0,Budget
+1037,Hungry House 1037,Hyderabad,Fast Food,270,2.9,976,414,0,Budget
+1477,Desi Palace 1477,Bengaluru,North Indian,450,3.5,717,503,1,Mid
+26,Grand House 26,Bengaluru,North Indian,670,3.7,885,518,1,Premium
+50,Hungry Bites 50,Bengaluru,Biryani,370,3.7,690,464,0,Mid
+1242,Royal House 1242,Hyderabad,Healthy Bowls,1110,3.7,316,122,0,Luxe
+450,Golden House 450,Bengaluru,Healthy Bowls,570,4.5,1202,140,0,Mid
+1262,Classic Plate 1262,Bengaluru,Street Food,290,4.0,1229,190,0,Budget
+618,Cafe House 618,Delhi,Biryani,660,3.9,202,707,1,Premium
+452,Royal Palace 452,Kolkata,Bakery,320,4.6,5,160,1,Mid
+471,Classic Hub 471,Hyderabad,North Indian,390,3.8,208,417,0,Mid
+857,Fresh Junction 857,Mumbai,South Indian,270,3.7,563,893,1,Budget
+764,Silver Table 764,Mumbai,Biryani,440,4.5,704,705,0,Mid
+1393,Silver Table 1393,Mumbai,Continental,1270,3.4,1214,287,0,Luxe
+672,Fresh Kitchen 672,Chennai,Healthy Bowls,370,4.4,544,104,0,Mid
+613,Grand House 613,Kolkata,Mughlai,630,5.0,662,159,0,Premium
+1006,Flavour Plate 1006,Ahmedabad,Chinese,550,4.2,581,329,1,Mid
+1485,Urban Bites 1485,Chennai,Pizza,430,4.0,1009,186,0,Mid
+1137,Little Hub 1137,Chennai,Fast Food,480,3.7,1094,346,0,Mid
+69,Hungry Plate 69,Ahmedabad,Chinese,480,4.091131700860357,5,155,0,Mid
+98,Golden Darbar 98,Mumbai,Biryani,280,4.4,831,868,0,Budget
+701,Hungry Plate 701,Chennai,Bakery,330,4.091131700860357,1331,135,0,Mid
+738,Silver Hub 738,Ahmedabad,Mughlai,660,3.6,420,134,1,Premium
+617,Cafe House 617,Bengaluru,Desserts,420,4.091131700860357,100,288,0,Mid
+945,Happy House 945,Hyderabad,Bakery,140,4.7,413,194,1,Budget
+851,Happy Kitchen 851,Mumbai,Pizza,360,3.6,1402,390,0,Mid
+1500,Golden Darbar 1500,Bengaluru,Fast Food,350,3.6,802,590,0,Mid
+883,Fresh Table 883,Kolkata,North Indian,500,4.4,1518,650,0,Mid
+504,Urban House 504,Bengaluru,Continental,1180,3.9,281,187,0,Luxe
+1476,Urban House 1476,Delhi,Fast Food,220,4.2,737,778,0,Budget
+139,Magic Corner 139,Hyderabad,South Indian,160,4.3,1838,451,0,Budget
+34,Magic Palace 34,Chennai,North Indian,500,3.8,1269,514,0,Mid
+651,Grand Corner 651,Chennai,Biryani,530,4.5,1956,512,0,Mid
+465,Flavour Palace 465,Mumbai,Biryani,370,4.2,737,856,0,Mid
+459,Grand Corner 459,Delhi,Mughlai,670,4.2,765,552,0,Premium
+1113,Urban House 1113,Chennai,South Indian,140,4.7,1059,302,1,Budget
+1232,Magic Palace 1232,Hyderabad,North Indian,450,4.5,1627,690,1,Mid
+1,Classic Palace 1,Delhi,Healthy Bowls,670,4.3,7,195,0,Premium
+874,Grand Bites 874,Bengaluru,Pizza,510,4.091131700860357,1123,381,0,Mid
+345,Little House 345,Chennai,Continental,1560,4.3,5,107,1,Luxe
+648,Classic Table 648,Kolkata,Mughlai,760,4.4,643,250,0,Premium
+986,Silver Kitchen 986,Hyderabad,North Indian,100,4.0,1112,278,0,Budget
+457,Flavour Plate 457,Delhi,South Indian,220,3.7,1161,650,1,Budget
+853,Little Bites 853,Mumbai,Fast Food,270,4.091131700860357,731,483,1,Budget
+152,Magic Corner 152,Bengaluru,Pizza,790,5.0,464,269,0,Premium
+474,Fresh Palace 474,Bengaluru,Bakery,210,4.2,823,289,0,Budget
+1364,Spice Darbar 1364,Delhi,Desserts,310,4.6,940,260,0,Mid
+1375,Silver Darbar 1375,Pune,Mughlai,910,4.0,465,393,0,Premium
+175,Tasty Table 175,Hyderabad,North Indian,380,4.4,1341,452,0,Mid
+1003,Classic Hub 1003,Mumbai,Continental,1130,4.2,791,251,0,Luxe
+1014,Little Darbar 1014,Kolkata,South Indian,230,3.8,1067,358,0,Budget
+493,Cafe Palace 493,Delhi,Mughlai,720,4.4,1124,389,1,Premium
+808,Desi Table 808,Kolkata,Fast Food,280,3.6,694,235,1,Budget
+1103,Urban Corner 1103,Bengaluru,Pizza,630,4.6,981,485,0,Premium
+1378,Hungry Palace 1378,Hyderabad,North Indian,600,4.3,947,684,0,Premium
+1313,Golden Kitchen 1313,Kolkata,Fast Food,310,3.6,1042,463,1,Mid
+276,Golden Darbar 276,Ahmedabad,Biryani,620,4.0,966,303,0,Premium
+821,Cafe Darbar 821,Chennai,South Indian,170,3.9,655,366,1,Budget
+184,Desi Hub 184,Mumbai,South Indian,370,3.9,1220,309,0,Mid
+179,Urban Table 179,Chennai,South Indian,140,4.091131700860357,5,408,0,Budget
+53,Grand Bites 53,Hyderabad,Biryani,560,4.2,803,614,1,Mid
+162,Grand Table 162,Bengaluru,South Indian,330,5.0,728,407,1,Mid
+389,Cafe Palace 389,Kolkata,Street Food,160,4.0,2063,312,0,Budget
+320,Flavour Table 320,Hyderabad,Biryani,180,4.2,1079,527,0,Budget
+433,Little Darbar 433,Kolkata,South Indian,190,4.091131700860357,1022,204,0,Budget
+500,Classic Plate 500,Mumbai,Biryani,430,3.8,498,1426,1,Mid
+62,Urban Corner 62,Chennai,North Indian,460,4.3,475,421,0,Mid
+1470,Grand House 1470,Hyderabad,Continental,830,4.4,1300,264,0,Premium
+775,Urban Corner 775,Bengaluru,Pizza,840,4.3,611,168,0,Premium
+1291,Little Plate 1291,Chennai,Biryani,440,4.0,1030,949,0,Mid
+1241,Royal Table 1241,Mumbai,Street Food,160,4.5,1597,270,0,Budget
+72,Fresh Junction 72,Bengaluru,Bakery,230,4.5,5,423,0,Budget
+1471,Grand House 1471,Mumbai,South Indian,230,4.4,2604,359,0,Budget
+7,Flavour Kitchen 7,Chennai,Fast Food,200,4.1,1291,423,0,Budget
+1188,Spice Bites 1188,Chennai,Continental,1210,4.3,864,135,0,Luxe
+640,Silver Kitchen 640,Pune,Fast Food,340,4.2,858,476,0,Mid
+1020,Silver Hub 1020,Ahmedabad,North Indian,560,4.091131700860357,876,476,0,Mid
+879,Hungry Palace 879,Kolkata,Pizza,700,4.091131700860357,1089,284,0,Premium
+358,Royal Table 358,Hyderabad,Fast Food,210,4.1,1174,362,1,Budget
+907,Urban Junction 907,Bengaluru,North Indian,400,4.0,1235,524,0,Mid
+221,Urban Darbar 221,Bengaluru,Mughlai,440,4.091131700860357,549,373,0,Mid
+1200,Fresh Darbar 1200,Delhi,Bakery,250,4.6,1143,204,0,Budget
+772,Desi Bites 772,Chennai,Mughlai,680,4.1,811,198,0,Premium
+232,Tasty Hub 232,Kolkata,Chinese,250,3.6,1005,135,0,Budget
+519,Desi Table 519,Bengaluru,South Indian,330,4.2,397,315,0,Mid
+391,Flavour Table 391,Pune,Chinese,650,3.8,707,233,1,Premium
+200,Urban Plate 200,Delhi,Chinese,540,3.9,614,380,1,Mid
+218,Tasty Table 218,Ahmedabad,Fast Food,390,3.4,562,219,0,Mid
+1394,Cafe Hub 1394,Chennai,Healthy Bowls,460,4.4,1522,108,0,Mid
+37,Happy Corner 37,Hyderabad,South Indian,210,3.8,995,283,0,Budget
+778,Cafe Kitchen 778,Bengaluru,Healthy Bowls,920,4.2,340,211,0,Premium
+1333,Fresh Bites 1333,Chennai,Fast Food,400,3.4,800,388,0,Mid
+384,Magic Junction 384,Bengaluru,Biryani,220,4.1,625,759,0,Budget
+1050,Little Junction 1050,Mumbai,Continental,1140,4.091131700860357,1185,243,0,Luxe
+256,Desi Bites 256,Delhi,Biryani,210,4.0,702,579,0,Budget
+172,Urban Bites 172,Kolkata,Fast Food,80,3.8,1216,164,0,Budget
+249,Hungry Bites 249,Delhi,North Indian,340,4.2,1088,591,0,Mid
+949,Fresh Table 949,Delhi,Fast Food,240,3.5,1327,394,0,Budget
+1301,Classic Corner 1301,Chennai,Fast Food,210,3.9,125,412,0,Budget
+1474,Grand Darbar 1474,Mumbai,Fast Food,280,4.5,309,549,1,Budget
+1279,Golden Plate 1279,Ahmedabad,Mughlai,760,4.6,820,180,0,Premium
+1445,Grand Corner 1445,Kolkata,North Indian,280,4.091131700860357,105,306,0,Budget
+1235,Golden Darbar 1235,Pune,North Indian,710,3.9,1249,615,0,Premium
+1211,Magic Darbar 1211,Bengaluru,Biryani,580,4.2,747,357,0,Mid
+387,Flavour Table 387,Mumbai,North Indian,440,4.0,1461,522,0,Mid
+555,Spice Palace 555,Ahmedabad,North Indian,430,3.2,391,341,0,Mid
+751,Grand Kitchen 751,Chennai,Pizza,590,4.7,1490,214,0,Mid
+757,Spice House 757,Mumbai,Healthy Bowls,810,4.1,738,145,0,Premium
+1221,Cafe Plate 1221,Mumbai,Biryani,580,3.8,326,1070,0,Mid
+836,Royal Table 836,Kolkata,Desserts,460,4.3,903,112,0,Mid
+1149,Tasty Darbar 1149,Mumbai,Mughlai,690,4.091131700860357,327,660,0,Premium
+864,Grand Table 864,Delhi,North Indian,420,4.4,837,652,0,Mid
+873,Happy Palace 873,Ahmedabad,Chinese,200,4.1,528,275,1,Budget
+429,Golden Bites 429,Delhi,Desserts,320,4.4,204,366,0,Mid
+581,Desi Hub 581,Ahmedabad,Fast Food,360,4.2,1055,290,0,Mid
+779,Silver Hub 779,Delhi,Fast Food,180,3.1,863,462,1,Budget
+904,Silver Darbar 904,Kolkata,Street Food,210,4.1,982,170,0,Budget
+1166,Royal Palace 1166,Bengaluru,South Indian,210,4.0,145,704,0,Budget
+1422,Flavour Plate 1422,Ahmedabad,North Indian,460,4.3,1380,435,0,Mid
+94,Fresh Hub 94,Ahmedabad,Fast Food,310,3.9,1550,276,0,Mid
+73,Flavour Hub 73,Mumbai,Street Food,190,4.0,360,539,0,Budget
+1329,Tasty Plate 1329,Hyderabad,South Indian,220,4.1,980,482,0,Budget
+816,Spice Hub 816,Hyderabad,Mughlai,230,4.091131700860357,853,135,0,Budget
+626,Magic Plate 626,Pune,Chinese,390,3.6,1480,223,0,Mid
+22,Cafe Corner 22,Mumbai,North Indian,190,3.6,1596,286,1,Budget
+265,Cafe Hub 265,Delhi,Fast Food,220,4.2,1231,394,0,Budget
+1000,Urban Darbar 1000,Kolkata,Fast Food,280,4.3,1406,372,0,Budget
+983,Magic Kitchen 983,Chennai,Bakery,210,4.2,2397,239,0,Budget
+205,Grand Palace 205,Pune,North Indian,510,3.8,5,477,0,Mid
+852,Fresh House 852,Mumbai,South Indian,230,4.5,965,666,0,Budget
+900,Spice House 900,Kolkata,Biryani,590,3.9,913,214,0,Mid
+806,Flavour House 806,Chennai,North Indian,390,4.0,632,395,0,Mid
+238,Flavour Hub 238,Pune,Bakery,270,4.0,1610,204,0,Budget
+1317,Tasty Hub 1317,Mumbai,Fast Food,280,3.5,1320,1024,1,Budget
+266,Cafe Corner 266,Bengaluru,North Indian,310,4.091131700860357,219,534,0,Mid
+543,Royal House 543,Ahmedabad,South Indian,390,4.7,1382,215,1,Mid
+1495,Hungry Palace 1495,Hyderabad,South Indian,310,4.3,1005,244,0,Mid
+346,Desi Darbar 346,Bengaluru,Pizza,960,4.2,1543,265,0,Premium
+1308,Little House 1308,Mumbai,Pizza,590,4.0,1288,481,0,Mid
+67,Fresh Junction 67,Ahmedabad,Fast Food,460,3.6,479,213,0,Mid
+889,Desi Kitchen 889,Pune,Chinese,220,3.7,1155,351,1,Budget
+174,Grand Corner 174,Bengaluru,Mughlai,640,4.2,1079,460,1,Premium
+805,Happy Hub 805,Delhi,Pizza,370,4.3,888,380,0,Mid
+1369,Hungry Plate 1369,Hyderabad,Desserts,350,4.9,534,250,0,Mid
+634,Hungry Darbar 634,Hyderabad,Biryani,610,4.7,499,758,1,Premium
+1499,Spice House 1499,Bengaluru,Fast Food,300,3.3,531,623,0,Mid
+941,Royal Hub 941,Delhi,Fast Food,90,3.8,617,325,0,Budget
+296,Silver Darbar 296,Hyderabad,Pizza,370,4.091131700860357,689,537,0,Mid
+75,Classic Plate 75,Delhi,South Indian,90,3.4,514,381,0,Budget
+240,Classic Table 240,Mumbai,Desserts,410,4.091131700860357,569,345,0,Mid
+569,Royal Plate 569,Bengaluru,Chinese,530,3.8,752,309,1,Mid
+239,Fresh Bites 239,Pune,Mughlai,450,4.1,744,150,0,Mid
+1314,Royal Plate 1314,Kolkata,Desserts,350,4.0,932,109,0,Mid
+301,Silver House 301,Bengaluru,Biryani,670,4.3,246,631,0,Premium
+553,Fresh Junction 553,Mumbai,Pizza,500,4.4,794,450,0,Mid
+814,Fresh Darbar 814,Kolkata,Street Food,100,4.5,102,146,0,Budget
+530,Spice Bites 530,Hyderabad,Pizza,230,3.9,293,252,0,Budget
+1309,Magic Darbar 1309,Ahmedabad,Biryani,690,4.1,541,325,0,Premium
+1217,Royal Table 1217,Hyderabad,Fast Food,350,3.5,1600,457,0,Mid
+973,Little Palace 973,Delhi,North Indian,450,4.1,5,903,0,Mid
+496,Classic Darbar 496,Bengaluru,Desserts,380,4.7,1524,296,0,Mid
+1277,Desi Table 1277,Pune,Street Food,250,4.1,1826,261,1,Budget
+1043,Silver Junction 1043,Kolkata,Fast Food,320,4.0,1339,245,1,Mid
+1195,Cafe Bites 1195,Bengaluru,Pizza,400,4.091131700860357,575,209,0,Mid
+1384,Fresh Darbar 1384,Hyderabad,North Indian,520,4.0,1161,491,0,Mid
+804,Spice Kitchen 804,Mumbai,Fast Food,290,3.2,1146,483,0,Budget
+283,Silver Darbar 283,Kolkata,Fast Food,220,3.6,998,352,0,Budget
+791,Tasty Darbar 791,Delhi,Biryani,80,4.1,1358,511,0,Budget
+423,Cafe Palace 423,Hyderabad,Mughlai,570,4.3,636,233,1,Mid
+1346,Spice Kitchen 1346,Delhi,Continental,1150,3.7,811,139,0,Luxe
+365,Golden Darbar 365,Delhi,North Indian,500,4.1,704,548,0,Mid
+17,Hungry Bites 17,Bengaluru,Chinese,370,4.0,839,639,0,Mid
+1142,Magic Hub 1142,Mumbai,Biryani,660,3.7,608,521,1,Premium
+20,Fresh Darbar 20,Pune,Fast Food,300,3.6,728,507,0,Mid
+629,Desi House 629,Chennai,South Indian,400,4.6,1009,633,0,Mid
+834,Flavour Darbar 834,Delhi,Continental,1140,4.2,640,241,0,Luxe
+564,Grand Palace 564,Pune,Biryani,370,3.8,1235,731,0,Mid
+164,Little Table 164,Delhi,Chinese,620,3.5,1626,228,1,Premium
+811,Silver Darbar 811,Delhi,Biryani,260,4.2,1190,535,0,Budget
+1366,Urban Table 1366,Kolkata,Desserts,200,4.3,80,151,0,Budget
+448,Happy Kitchen 448,Kolkata,South Indian,240,4.3,5,472,1,Budget
+1039,Tasty Bites 1039,Mumbai,South Indian,290,4.0,866,915,0,Budget
+1370,Desi Plate 1370,Delhi,Biryani,840,4.0,5,329,0,Premium
+317,Flavour Junction 317,Ahmedabad,Pizza,440,3.9,194,213,0,Mid
+157,Magic Darbar 157,Pune,South Indian,280,4.0,410,254,0,Budget
+1365,Happy House 1365,Mumbai,Chinese,520,3.6,1110,378,0,Mid
+115,Urban Plate 115,Chennai,Mughlai,460,4.3,955,402,0,Mid
+915,Hungry Plate 915,Pune,Chinese,420,4.5,199,355,0,Mid
+1036,Royal Junction 1036,Pune,Bakery,230,4.6,1776,244,0,Budget
+1305,Urban Plate 1305,Delhi,Desserts,90,5.0,1398,240,0,Budget
+1108,Spice Palace 1108,Mumbai,South Indian,230,4.0,153,583,0,Budget
+1336,Royal Corner 1336,Pune,Street Food,230,4.2,1045,278,1,Budget
+497,Classic House 497,Delhi,Biryani,330,4.2,1789,668,0,Mid
+192,Desi House 192,Ahmedabad,Desserts,310,4.4,1552,99,0,Mid
+447,Urban Plate 447,Pune,Healthy Bowls,830,4.3,117,100,0,Premium
+287,Desi Junction 287,Chennai,North Indian,140,4.091131700860357,626,197,0,Budget
+66,Golden Corner 66,Bengaluru,Continental,1010,4.3,1096,272,1,Luxe
+1085,Hungry Corner 1085,Pune,Pizza,380,3.8,1521,304,0,Mid
+449,Happy Plate 449,Ahmedabad,Healthy Bowls,510,3.7,642,69,0,Mid
+556,Golden Table 556,Bengaluru,Fast Food,370,4.091131700860357,1148,315,1,Mid
+967,Grand Junction 967,Kolkata,Mughlai,870,3.7,629,237,0,Premium
+1030,Magic Plate 1030,Pune,Street Food,160,3.8,446,210,0,Budget
+638,Urban Hub 638,Chennai,Bakery,290,4.6,1076,219,0,Budget
+950,Royal House 950,Mumbai,Mughlai,300,4.3,777,297,0,Mid
+58,Magic Bites 58,Hyderabad,Continental,1480,4.9,874,141,0,Luxe
+545,Golden Plate 545,Bengaluru,Chinese,610,4.1,1060,404,1,Premium
+1491,Fresh Kitchen 1491,Bengaluru,Biryani,490,4.1,629,790,0,Mid
+1123,Tasty Palace 1123,Mumbai,Biryani,410,4.0,878,954,0,Mid
+1363,Fresh Plate 1363,Hyderabad,Desserts,200,5.0,254,234,1,Budget
+830,Royal Kitchen 830,Delhi,Fast Food,500,4.5,661,350,0,Mid
+409,Golden House 409,Delhi,Continental,1380,3.6,407,278,0,Luxe
+699,Fresh Bites 699,Bengaluru,Chinese,130,4.091131700860357,1394,481,0,Budget
+721,Fresh House 721,Kolkata,Biryani,370,3.5,886,375,0,Mid
+1420,Silver Palace 1420,Kolkata,Healthy Bowls,470,3.8,733,98,0,Mid
+52,Royal House 52,Chennai,Pizza,810,4.2,1870,211,1,Premium
+1372,Hungry Corner 1372,Mumbai,South Indian,120,4.5,1442,513,0,Budget
+677,Magic Hub 677,Hyderabad,Healthy Bowls,670,4.2,913,177,0,Premium
+79,Royal Bites 79,Pune,North Indian,700,4.091131700860357,1092,320,0,Premium
+10,Little Kitchen 10,Mumbai,Chinese,300,3.3,616,555,0,Mid
+1121,Golden Junction 1121,Pune,Street Food,100,3.6,1247,120,0,Budget
+140,Grand Kitchen 140,Ahmedabad,Biryani,80,4.6,1345,248,0,Budget
+1493,Grand Corner 1493,Kolkata,South Indian,430,4.1,1524,152,0,Mid
+842,Hungry House 842,Chennai,Desserts,450,4.7,948,212,0,Mid
+893,Grand Corner 893,Pune,North Indian,340,3.6,574,317,0,Mid
+219,Spice Darbar 219,Bengaluru,Mughlai,740,4.6,1108,362,0,Premium
+636,Cafe Darbar 636,Bengaluru,Chinese,490,3.8,724,409,0,Mid
+270,Silver Table 270,Kolkata,North Indian,490,3.6,1621,438,0,Mid
+1457,Flavour House 1457,Hyderabad,Chinese,720,3.8,354,176,1,Premium
+1165,Cafe Junction 1165,Delhi,Continental,1080,4.1,990,259,0,Luxe
+376,Happy Darbar 376,Kolkata,Chinese,590,3.4,1429,191,0,Mid
+375,Magic Corner 375,Mumbai,Bakery,330,4.0,874,305,0,Mid
+120,Desi Junction 120,Bengaluru,Street Food,220,4.1,863,276,1,Budget
+359,Cafe Junction 359,Pune,Mughlai,430,4.0,1656,208,0,Mid
+588,Happy Palace 588,Ahmedabad,North Indian,530,4.0,596,268,0,Mid
+338,Magic Plate 338,Bengaluru,Bakery,230,3.8,863,317,0,Budget
+694,Grand Palace 694,Delhi,North Indian,440,4.3,755,558,1,Mid
+1012,Spice Junction 1012,Mumbai,Healthy Bowls,750,4.4,379,145,1,Premium
+985,Golden Plate 985,Pune,Pizza,950,4.6,380,130,0,Premium
+25,Magic House 25,Bengaluru,Continental,450,4.1,1406,131,0,Mid
+923,Grand House 923,Ahmedabad,North Indian,550,4.0,1477,197,0,Mid
+930,Happy Corner 930,Chennai,Biryani,280,3.8,1126,516,0,Budget
+1115,Fresh Bites 1115,Mumbai,Bakery,470,4.5,1765,160,0,Mid
+1487,Urban Table 1487,Ahmedabad,North Indian,210,3.7,954,196,0,Budget
+309,Magic Kitchen 309,Mumbai,Mughlai,810,4.091131700860357,1174,348,0,Premium
+405,Flavour Palace 405,Hyderabad,North Indian,970,4.2,603,237,0,Premium
+1281,Golden Junction 1281,Delhi,Fast Food,230,4.091131700860357,565,984,0,Budget
+1049,Urban House 1049,Delhi,Mughlai,300,4.3,650,291,0,Mid
+428,Tasty Darbar 428,Bengaluru,Fast Food,260,3.6,1241,523,0,Budget
+862,Happy Table 862,Bengaluru,Fast Food,350,4.0,815,440,1,Mid
+1402,Fresh Plate 1402,Kolkata,Fast Food,250,4.0,1313,467,0,Budget
+1072,Desi Darbar 1072,Hyderabad,Pizza,610,3.9,388,370,0,Premium
+859,Urban Kitchen 859,Ahmedabad,Chinese,360,4.4,505,316,0,Mid
+96,Happy Kitchen 96,Mumbai,Pizza,570,3.7,1012,475,0,Mid
+1466,Fresh Table 1466,Bengaluru,Street Food,180,4.2,253,404,0,Budget
+1340,Tasty Bites 1340,Mumbai,Chinese,250,3.6,844,407,0,Budget
+578,Spice Kitchen 578,Hyderabad,Fast Food,280,3.9,848,430,0,Budget
+1141,Tasty Hub 1141,Chennai,Mughlai,760,4.2,587,320,0,Premium
+420,Silver Junction 420,Kolkata,Mughlai,760,4.0,1195,360,0,Premium
+785,Urban Darbar 785,Bengaluru,North Indian,580,4.1,5,595,0,Mid
+400,Cafe House 400,Mumbai,Bakery,260,4.0,1166,237,0,Budget
+443,Flavour Corner 443,Mumbai,Healthy Bowls,770,4.2,35,128,1,Premium
+1377,Cafe House 1377,Chennai,Continental,880,4.0,1413,142,0,Premium
+736,Magic Plate 736,Hyderabad,Mughlai,370,3.9,1434,257,0,Mid
+1322,Magic House 1322,Bengaluru,Continental,1320,4.1,113,183,0,Luxe
+121,Golden Palace 121,Bengaluru,Fast Food,270,3.4,960,499,0,Budget
+594,Hungry Corner 594,Delhi,North Indian,390,4.8,1235,756,0,Mid
+1352,Golden Junction 1352,Bengaluru,Desserts,260,4.9,880,384,0,Budget
+630,Desi Bites 630,Chennai,Biryani,80,4.2,1043,450,0,Budget
+169,Grand Kitchen 169,Chennai,Bakery,320,4.2,1310,143,0,Mid
+951,Magic Junction 951,Bengaluru,Chinese,290,3.8,1132,451,0,Budget
+1153,Hungry Corner 1153,Mumbai,Bakery,190,4.7,777,460,1,Budget
+995,Silver Plate 995,Delhi,Chinese,190,3.7,1077,579,0,Budget
+799,Happy House 799,Delhi,Street Food,210,3.7,726,566,0,Budget
+1226,Royal Table 1226,Chennai,Pizza,400,4.3,370,252,0,Mid
+976,Classic Bites 976,Ahmedabad,Street Food,150,3.9,996,235,0,Budget
+824,Fresh Table 824,Hyderabad,North Indian,510,4.2,690,607,1,Mid
+489,Flavour Table 489,Delhi,North Indian,580,4.0,5,608,0,Mid
+583,Little Plate 583,Pune,Continental,860,3.9,575,150,0,Premium
+918,Hungry Darbar 918,Hyderabad,North Indian,460,4.2,1191,383,1,Mid
+305,Happy Palace 305,Mumbai,Bakery,260,4.6,720,396,1,Budget
+390,Silver Kitchen 390,Delhi,Pizza,330,4.0,1046,290,0,Mid
+311,Tasty Plate 311,Hyderabad,Chinese,420,3.7,611,272,1,Mid
+929,Urban Hub 929,Hyderabad,Desserts,290,4.9,1585,192,0,Budget
+1306,Cafe Table 1306,Bengaluru,Biryani,420,4.0,1445,899,1,Mid
+584,Royal Palace 584,Hyderabad,North Indian,580,3.7,1040,635,0,Mid
+484,Flavour Kitchen 484,Delhi,Chinese,440,3.7,1568,494,0,Mid
+45,Golden House 45,Mumbai,Fast Food,230,3.4,1002,468,0,Budget
+1041,Little Corner 1041,Pune,South Indian,160,4.2,686,260,0,Budget
+1091,Hungry Palace 1091,Kolkata,Desserts,350,4.5,1651,193,0,Mid
+40,Spice Hub 40,Mumbai,Fast Food,250,3.8,482,697,0,Budget
+1351,Royal Junction 1351,Mumbai,Chinese,550,3.9,5,411,0,Mid
+285,Magic House 285,Bengaluru,Chinese,280,4.2,756,470,0,Budget
+1172,Fresh House 1172,Delhi,Fast Food,300,4.4,804,979,0,Mid
+708,Cafe Kitchen 708,Kolkata,Biryani,620,4.091131700860357,1336,355,0,Premium
+567,Happy Darbar 567,Mumbai,Bakery,170,4.6,1093,223,0,Budget
+1397,Desi Darbar 1397,Chennai,Healthy Bowls,280,4.4,687,80,0,Budget
+122,Cafe Kitchen 122,Chennai,Fast Food,100,3.7,1781,327,0,Budget
+1212,Royal Corner 1212,Hyderabad,Bakery,290,4.6,836,308,0,Budget
+1461,Magic House 1461,Bengaluru,Healthy Bowls,780,4.9,1776,226,1,Premium
+225,Happy Table 225,Pune,Street Food,130,3.9,1239,127,0,Budget
+1390,Tasty Corner 1390,Ahmedabad,North Indian,660,3.9,1091,280,0,Premium
+46,Little Corner 46,Chennai,Desserts,340,4.0,206,191,0,Mid
+1187,Magic Table 1187,Kolkata,Fast Food,150,4.091131700860357,531,139,0,Budget
+894,Royal Bites 894,Chennai,Chinese,80,3.9,663,219,1,Budget
+289,Golden Junction 289,Hyderabad,Pizza,1010,3.7,425,105,0,Luxe
+1168,Fresh Table 1168,Pune,Biryani,440,3.9,1214,357,0,Mid
+1208,Silver Junction 1208,Hyderabad,Mughlai,600,4.5,1197,382,0,Premium
+1112,Urban Corner 1112,Chennai,Biryani,580,3.4,818,561,0,Mid
+406,Cafe Palace 406,Bengaluru,Pizza,160,4.091131700860357,807,287,0,Budget
+521,Cafe Junction 521,Hyderabad,Desserts,540,5.0,425,188,0,Mid
+1362,Desi House 1362,Bengaluru,Continental,860,3.6,960,183,0,Premium
+1399,Tasty Corner 1399,Delhi,North Indian,500,4.091131700860357,1062,1151,0,Mid
+1271,Golden Darbar 1271,Bengaluru,Biryani,780,4.6,606,443,1,Premium
+887,Flavour Plate 887,Bengaluru,North Indian,180,4.1,862,534,1,Budget
+509,Urban Darbar 509,Chennai,Street Food,250,4.091131700860357,1080,246,1,Budget
+292,Magic Palace 292,Kolkata,Desserts,280,4.6,673,113,0,Budget
+1008,Urban Kitchen 1008,Kolkata,Desserts,150,4.9,580,108,0,Budget
+341,Fresh Table 341,Hyderabad,Desserts,280,4.6,841,114,1,Budget
+560,Little House 560,Kolkata,Healthy Bowls,950,4.1,365,65,0,Premium
+591,Royal Table 591,Delhi,Fast Food,510,3.5,630,217,0,Mid
+1480,Golden Kitchen 1480,Pune,Pizza,480,4.3,648,199,0,Mid
+1331,Fresh Junction 1331,Mumbai,Mughlai,670,4.1,1050,401,1,Premium
+1119,Classic Hub 1119,Chennai,Bakery,250,4.1,984,207,1,Budget
+100,Royal Corner 100,Ahmedabad,Chinese,750,4.0,1699,86,1,Premium
+229,Cafe Hub 229,Chennai,Desserts,210,5.0,1218,155,0,Budget
+1383,Flavour Kitchen 1383,Mumbai,Fast Food,410,4.3,977,783,0,Mid
+963,Flavour Junction 963,Mumbai,Fast Food,380,3.7,247,771,0,Mid
+794,Grand Corner 794,Kolkata,North Indian,650,3.5,720,257,0,Premium
+528,Royal Corner 528,Hyderabad,Street Food,130,3.9,401,215,1,Budget
+1104,Cafe Kitchen 1104,Kolkata,Chinese,470,3.7,1772,296,0,Mid
+1077,Golden Corner 1077,Mumbai,Chinese,350,4.1,1230,640,0,Mid
+133,Urban House 133,Ahmedabad,Chinese,420,3.2,206,190,0,Mid
+161,Desi Kitchen 161,Pune,Chinese,370,4.0,1011,340,0,Mid
+920,Magic Kitchen 920,Mumbai,Continental,1590,4.3,1326,239,0,Luxe
+517,Happy Palace 517,Pune,Desserts,290,4.2,617,136,0,Budget
+890,Cafe Palace 890,Bengaluru,Fast Food,340,3.9,573,665,0,Mid
+332,Golden Corner 332,Mumbai,Fast Food,260,3.5,677,566,1,Budget
+666,Spice Table 666,Bengaluru,Fast Food,360,3.3,807,466,0,Mid
+1447,Cafe Junction 1447,Ahmedabad,Biryani,330,3.9,1099,590,0,Mid
+1439,Classic Junction 1439,Hyderabad,South Indian,170,4.3,1555,362,0,Budget
+709,Cafe Bites 709,Kolkata,Fast Food,120,4.4,473,374,0,Budget
+71,Happy Kitchen 71,Hyderabad,Fast Food,260,4.1,905,384,0,Budget
+237,Desi Table 237,Mumbai,North Indian,320,4.2,996,624,0,Mid
+1017,Little Corner 1017,Bengaluru,Chinese,290,4.091131700860357,227,391,0,Budget
+1408,Flavour Palace 1408,Kolkata,Desserts,330,4.091131700860357,1292,121,0,Mid
+719,Happy Table 719,Kolkata,North Indian,500,4.0,1405,564,0,Mid
+14,Happy Plate 14,Hyderabad,Fast Food,390,3.8,1578,278,0,Mid
