@@ -122,7 +122,7 @@ def clean_data():
 
     df["price_tier"] = df["price_for_two"].map(assign_price_tier)
 
-    # Calculate the 25 required A.1 results.
+   # Calculate the required A.1 results.
     chain_restaurants = int(df["is_chain"].sum())
 
     tier_Budget = int((df["price_tier"] == "Budget").sum())
