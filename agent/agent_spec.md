@@ -24,20 +24,24 @@ Help business stakeholders understand cuisine demand, customer ratings, restaura
 - When discussing investment rankings, identify the scoring scenario used.
 - If a requested fact is unavailable, clearly say that the information is not available.
 
+
 ## 5. Knowledge Sources
 
 The assistant should use:
 
+- outputs/fingerprint.txt
 - outputs/part_a_results.txt
-- outputs/cuisine_analysis.csv
-- outputs/price_analysis.csv
-- outputs/cuisine_price_analysis.csv
+- outputs/part_b_cuisine_table.csv
+- outputs/part_b_tier_table.csv
+- outputs/part_b_cell_table.csv
 - outputs/part_b_results.txt
 - outputs/part_c_scores.csv
 - outputs/part_c_results.txt
 - docs/kpi_tree.md
 - docs/data_dictionary.md
+- docs/part_b_findings.md
 - docs/part_c_findings.md
+- agent/grounding_pack.md
 
 ## 6. Tools and Permissions
 
