@@ -10,7 +10,9 @@
 
 **Y-axis:** Cuisine
 
-**Data source:** outputs/cuisine_analysis.csv
+**Data source:** `outputs/part_b_cuisine_table.csv`
+
+**Value field:** `total_orders`
 
 **Recommended sorting:** Descending by total monthly orders.
 
@@ -30,7 +32,9 @@
 
 **Y-axis:** Total monthly orders
 
-**Data source:** outputs/price_analysis.csv
+**Data source:** `outputs/part_b_tier_table.csv`
+
+**Value field:** `total_orders`
 
 **Recommended sorting:** Budget, Mid, Premium, Luxe.
 
@@ -56,7 +60,7 @@
 - Quality score
 - Headroom score
 
-**Data source:** outputs/part_c_scores.csv
+**Data source:** `outputs/part_c_scores.csv`
 
 **Recommended sorting:** Descending by baseline investment score.
 
@@ -66,11 +70,20 @@
 
 ---
 
+## Suggested Dashboard Layout
+
+1. **Header:** Swiggy Restaurant Catalog Investment Analysis.
+2. **KPI cards:** Total monthly orders (480,255), Tier-1 restaurants (1,257), highest average cuisine orders (Biryani: approximately 590), and highest average price-tier orders (Mid: approximately 433).
+3. **First chart row:** Cuisine Demand Comparison and Price Tier Performance.
+4. **Second chart row:** Cuisine Investment Score Comparison, using all four scoring scenarios.
+5. **Footer:** State that the dataset is synthetic and that investment scores are scenario-based.
+
 ## General Design Guidelines
 
 - Use clear chart titles and axis labels.
-- Display appropriate number formats.
+- Display order counts as whole numbers and investment scores consistently to two decimal places.
 - Avoid unnecessary visual clutter.
-- Use consistent formatting across charts.
+- Use consistent formatting across all charts.
 - Highlight important findings without hiding other data.
 - Include the data source for transparency.
+- Keep the four investment scenarios visually distinguishable.
